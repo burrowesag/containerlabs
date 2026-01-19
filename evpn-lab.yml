@@ -1,0 +1,129 @@
+name: evpn01
+
+mgmt:
+  network: st
+  ipv4-subnet: 10.200.0.0/24
+
+topology:
+  kinds:
+    nokia_srlinux:
+      image: ghcr.io/nokia/srlinux:24.10.6-209-arm64
+      type: ixr-d2l
+    linux:
+      image: ghcr.io/srl-labs/network-multitool
+
+  nodes:
+    leaf101:
+      kind: nokia_srlinux
+      type: ixr-d2
+      mgmt-ipv4: 10.200.0.11
+    leaf102:
+      kind: nokia_srlinux
+      type: ixr-d2
+      mgmt-ipv4: 10.200.0.12
+    leaf201:
+      kind: nokia_srlinux
+      type: ixr-d2
+      mgmt-ipv4: 10.200.0.13
+    leaf202:
+      kind: nokia_srlinux
+      type: ixr-d2
+      mgmt-ipv4: 10.200.0.14
+    spine101:
+      kind: nokia_srlinux
+      type: ixr-d3
+      mgmt-ipv4: 10.200.0.15
+    spine102:
+      kind: nokia_srlinux
+      type: ixr-d3
+      mgmt-ipv4: 10.200.0.16
+    spine201:
+      kind: nokia_srlinux
+      type: ixr-d3
+      mgmt-ipv4: 10.200.0.17
+    spine202:
+      kind: nokia_srlinux
+      type: ixr-d3
+      mgmt-ipv4: 10.200.0.18
+    
+    client1:
+      kind: linux
+      mgmt-ipv4: 10.200.0.21
+      exec:
+        - ip link add bond0 type bond mode 802.3ad
+        - ip link set address 00:c1:ab:00:00:11 dev bond0
+        - ip addr add 192.168.0.11/24 dev bond0
+        - ip link set eth1 down 
+        - ip link set eth2 down
+        - ip link set eth1 master bond0
+        - ip link set eth2 master bond0
+        - ip link set eth1 up 
+        - ip link set eth2 up  
+        - ip link set bond0 up
+    client2:
+      kind: linux
+      mgmt-ipv4: 10.200.0.22
+      exec:
+        - ip link add bond0 type bond mode 802.3ad
+        - ip link set address 00:c1:ab:00:00:12 dev bond0
+        - ip addr add 192.168.0.12/24 dev bond0
+        - ip link set eth1 down 
+        - ip link set eth2 down
+        - ip link set eth1 master bond0
+        - ip link set eth2 master bond0
+        - ip link set eth1 up 
+        - ip link set eth2 up  
+        - ip link set bond0 up
+    client3:
+      kind: linux
+      mgmt-ipv4: 10.200.0.23
+      exec:
+        - ip link add bond0 type bond mode 802.3ad
+        - ip link set address 00:c1:ab:00:00:13 dev bond0
+        - ip addr add 192.168.0.13/24 dev bond0
+        - ip link set eth1 down 
+        - ip link set eth2 down
+        - ip link set eth1 master bond0
+        - ip link set eth2 master bond0
+        - ip link set eth1 up 
+        - ip link set eth2 up  
+        - ip link set bond0 up
+    client4:
+      kind: linux
+      mgmt-ipv4: 10.200.0.24
+      exec:
+        - ip link add bond0 type bond mode 802.3ad
+        - ip link set address 00:c1:ab:00:00:14 dev bond0
+        - ip addr add 192.168.0.14/24 dev bond0
+        - ip link set eth1 down 
+        - ip link set eth2 down
+        - ip link set eth1 master bond0
+        - ip link set eth2 master bond0
+        - ip link set eth1 up 
+        - ip link set eth2 up  
+        - ip link set bond0 up
+
+  links:
+    # leaf/spine interconnects
+    - endpoints: ["leaf101:e1-48", "spine101:e1-1"]
+    - endpoints: ["leaf101:e1-49", "spine102:e1-1"]
+    - endpoints: ["leaf102:e1-48", "spine101:e1-2"]
+    - endpoints: ["leaf102:e1-49", "spine102:e1-2"]
+    - endpoints: ["leaf201:e1-48", "spine201:e1-3"]
+    - endpoints: ["leaf201:e1-49", "spine202:e1-3"]
+    - endpoints: ["leaf202:e1-48", "spine201:e1-4"]
+    - endpoints: ["leaf202:e1-49", "spine202:e1-4"]
+    # spine/spine interconnects
+    - endpoints: ["spine101:e1-48", "spine201:e1-48"]
+    - endpoints: ["spine101:e1-49", "spine202:e1-49"]
+    - endpoints: ["spine102:e1-49", "spine201:e1-49"]
+    - endpoints: ["spine102:e1-48", "spine202:e1-48"]
+    # server links
+    - endpoints: ["client1:eth1", "leaf101:e1-1"]
+    - endpoints: ["client1:eth2", "leaf102:e1-1"]
+    - endpoints: ["client2:eth1", "leaf101:e1-2"]
+    - endpoints: ["client2:eth2", "leaf102:e1-2"]
+    - endpoints: ["client3:eth1", "leaf201:e1-1"]
+    - endpoints: ["client3:eth2", "leaf202:e1-1"]
+    - endpoints: ["client4:eth1", "leaf201:e1-2"]
+    - endpoints: ["client4:eth2", "leaf202:e1-2"]
