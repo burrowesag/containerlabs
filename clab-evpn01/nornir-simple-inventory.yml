@@ -1,0 +1,61 @@
+---
+client1:
+    username: 
+    password: 
+    platform: linux
+    hostname: 10.200.0.21
+client2:
+    username: 
+    password: 
+    platform: linux
+    hostname: 10.200.0.22
+client3:
+    username: 
+    password: 
+    platform: linux
+    hostname: 10.200.0.23
+client4:
+    username: 
+    password: 
+    platform: linux
+    hostname: 10.200.0.24
+leaf101:
+    username: admin
+    password: NokiaSrl1!
+    platform: nokia_srlinux
+    hostname: 10.200.0.11
+leaf102:
+    username: admin
+    password: NokiaSrl1!
+    platform: nokia_srlinux
+    hostname: 10.200.0.12
+leaf201:
+    username: admin
+    password: NokiaSrl1!
+    platform: nokia_srlinux
+    hostname: 10.200.0.13
+leaf202:
+    username: admin
+    password: NokiaSrl1!
+    platform: nokia_srlinux
+    hostname: 10.200.0.14
+spine101:
+    username: admin
+    password: NokiaSrl1!
+    platform: nokia_srlinux
+    hostname: 10.200.0.15
+spine102:
+    username: admin
+    password: NokiaSrl1!
+    platform: nokia_srlinux
+    hostname: 10.200.0.16
+spine201:
+    username: admin
+    password: NokiaSrl1!
+    platform: nokia_srlinux
+    hostname: 10.200.0.17
+spine202:
+    username: admin
+    password: NokiaSrl1!
+    platform: nokia_srlinux
+    hostname: 10.200.0.18

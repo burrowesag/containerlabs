@@ -1,0 +1,413 @@
+
+c
+>"
+	interface
+nameethernet-1/28
+transceiver	
+healthz21768881307392579352B£Á¹ËòÚŸƒ
+c
+>"
+	interface
+nameethernet-1/21
+transceiver	
+healthz21768881307392567185B£Á¹Ëëûžƒ
+c
+>"
+	interface
+nameethernet-1/24
+transceiver	
+healthz21768881307392572894B£Á¹Ë¸¨Ÿƒ
+c
+>"
+	interface
+nameethernet-1/35
+transceiver	
+healthz21768881307392590852B£Á¹ËÞ´ ƒ
+c
+>"
+	interface
+nameethernet-1/23
+transceiver	
+healthz21768881307392570894B£Á¹Ëè˜Ÿƒ
+a
+=!
+	interface
+nameethernet-1/1
+transceiver	
+healthz21768881307376736582B£Á¹Ë ßØ{
+c
+>"
+	interface
+nameethernet-1/39
+transceiver	
+healthz21768881307392597935B£Á¹Ë‰ì ƒ
+c
+>"
+	interface
+nameethernet-1/44
+transceiver	
+healthz21768881307392605769B£Á¹Ë£©¡ƒ
+c
+>"
+	interface
+nameethernet-1/52
+transceiver	
+healthz21768881307392620019B£Á¹ËÍ˜¢ƒ
+c
+>"
+	interface
+nameethernet-1/41
+transceiver	
+healthz21768881307392600810B£Á¹ËÄ‚¡ƒ
+c
+>"
+	interface
+nameethernet-1/47
+transceiver	
+healthz21768881307392610685B£Á¹Ë×Ï¡ƒ
+b
+=!
+	interface
+nameethernet-1/7
+transceiver	
+healthz21768881307392542727B£Á¹Ëá¼ƒ
+c
+>"
+	interface
+nameethernet-1/25
+transceiver	
+healthz21768881307392574352B£Á¹Ëê³Ÿƒ
+c
+>"
+	interface
+nameethernet-1/51
+transceiver	
+healthz21768881307392618144B£Á¹Ëú‰¢ƒ
+c
+>"
+	interface
+nameethernet-1/36
+transceiver	
+healthz21768881307392592977B£Á¹Ë«Å ƒ
+c
+>"
+	interface
+nameethernet-1/50
+transceiver	
+healthz21768881307392616185B£Á¹ËÓú¡ƒ
+T
+.
+
+platform
+linecard	
+slot1	
+healthz21768881307376340707B£Á¹Ë½ÊÀ{
+R
+.
+
+platform
+linecard	
+slot1	
+healthz21768957954756778086B©¾ËÔäÆs
+U
+.
+
+platform
+linecard	
+slot1	
+healthz21768957956175509843Bª¾ËÁ’œ»
+c
+>"
+	interface
+nameethernet-1/20
+transceiver	
+healthz21768881307392565685B£Á¹Ëðžƒ
+c
+>"
+	interface
+nameethernet-1/40
+transceiver	
+healthz21768881307392599352B£Á¹Ë’÷ ƒ
+c
+>"
+	interface
+nameethernet-1/29
+transceiver	
+healthz21768881307392580810B£Á¹Ë¤æŸƒ
+c
+>"
+	interface
+nameethernet-1/34
+transceiver	
+healthz21768881307392589269B£Á¹Ë¯¨ ƒ
+c
+>"
+	interface
+nameethernet-1/42
+transceiver	
+healthz21768881307392602852B£Á¹Ë¾’¡ƒ
+c
+>"
+	interface
+nameethernet-1/38
+transceiver	
+healthz21768881307392595894B£Á¹ËÜ ƒ
+c
+>"
+	interface
+nameethernet-1/17
+transceiver	
+healthz21768881307392560602B£Á¹Ë´Èžƒ
+c
+>"
+	interface
+nameethernet-1/13
+transceiver	
+healthz21768881307392553852B£Á¹ËÖ“žƒ
+c
+>"
+	interface
+nameethernet-1/12
+transceiver	
+healthz21768881307392551311B£Á¹Ëéÿƒ
+c
+>"
+	interface
+nameethernet-1/54
+transceiver	
+healthz21768881307392623477B£Á¹ËÏ³¢ƒ
+c
+>"
+	interface
+nameethernet-1/30
+transceiver	
+healthz21768881307392582810B£Á¹ËôõŸƒ
+P
+,
+
+platform
+fan-tray
+id2	
+healthz21768881307376187208B£Á¹Ë¢›·{
+c
+>"
+	interface
+nameethernet-1/48
+transceiver	
+healthz21768881307392613269B£Á¹Ëïã¡ƒ
+c
+>"
+	interface
+nameethernet-1/55
+transceiver	
+healthz21768881307392624935B£Á¹Ë¿¢ƒ
+b
+=!
+	interface
+nameethernet-1/6
+transceiver	
+healthz21768881307392540311B£Á¹Ëñ©ƒ
+c
+>"
+	interface
+nameethernet-1/31
+transceiver	
+healthz21768881307392584227B£Á¹Ëý€ ƒ
+c
+>"
+	interface
+nameethernet-1/53
+transceiver	
+healthz21768881307392621477B£Á¹Ëÿ£¢ƒ
+c
+>"
+	interface
+nameethernet-1/16
+transceiver	
+healthz21768881307392559102B£Á¹ËØ¼žƒ
+c
+>"
+	interface
+nameethernet-1/43
+transceiver	
+healthz21768881307392604310B£Á¹Ëð¡ƒ
+b
+=!
+	interface
+nameethernet-1/3
+transceiver	
+healthz21768881307392533477B£Á¹Ë¿ôœƒ
+c
+>"
+	interface
+nameethernet-1/37
+transceiver	
+healthz21768881307392594435B£Á¹ËÝÐ ƒ
+H
+"
+
+platform	
+chassis	
+healthz21768881307374806376B£Á¹ËÂ÷âz
+c
+>"
+	interface
+nameethernet-1/56
+transceiver	
+healthz21768881307392626394B£Á¹Ë´Ê¢ƒ
+c
+>"
+	interface
+nameethernet-1/49
+transceiver	
+healthz21768881307392614727B£Á¹Ë¡ï¡ƒ
+c
+>"
+	interface
+nameethernet-1/32
+transceiver	
+healthz21768881307392585727B£Á¹ËÙŒ ƒ
+P
+,
+
+platform
+fan-tray
+id4	
+healthz21768881307376190749B£Á¹Ë÷¶·{
+c
+>"
+	interface
+nameethernet-1/33
+transceiver	
+healthz21768881307392587769B£Á¹ËÓœ ƒ
+c
+>"
+	interface
+nameethernet-1/19
+transceiver	
+healthz21768881307392564185B£Á¹Ë³äžƒ
+c
+>"
+	interface
+nameethernet-1/45
+transceiver	
+healthz21768881307392607727B£Á¹ËÉ¸¡ƒ
+T
+0
+
+platform
+power-supply
+id2	
+healthz21768881307376349957B£Á¹Ëß’Á{
+c
+>"
+	interface
+nameethernet-1/10
+transceiver	
+healthz21768881307392548227B£Á¹ËÝçƒ
+c
+>"
+	interface
+nameethernet-1/14
+transceiver	
+healthz21768881307392555436B£Á¹Ë† žƒ
+b
+=!
+	interface
+nameethernet-1/8
+transceiver	
+healthz21768881307392544352B£Á¹ËºÉƒ
+b
+=!
+	interface
+nameethernet-1/4
+transceiver	
+healthz21768881307392536144B£Á¹Ëª‰ƒ
+P
+,
+
+platform
+fan-tray
+id1	
+healthz21768881307376181416B£Á¹Ë‚î¶{
+P
+,
+
+platform
+fan-tray
+id3	
+healthz21768881307376189083B£Á¹Ëõ©·{
+c
+>"
+	interface
+nameethernet-1/22
+transceiver	
+healthz21768881307392569435B£Á¹ËµŸƒ
+S
+-
+
+platform
+control	
+slotA	
+healthz21768881307376170124B£Á¹Ëæ•¶{
+b
+=!
+	interface
+nameethernet-1/5
+transceiver	
+healthz21768881307392537894B£Á¹Ë€—ƒ
+b
+=!
+	interface
+nameethernet-1/2
+transceiver	
+healthz21768881307392526977B£Á¹ËÛÁœƒ
+c
+>"
+	interface
+nameethernet-1/11
+transceiver	
+healthz21768881307392549769B£Á¹Ëãóƒ
+c
+>"
+	interface
+nameethernet-1/26
+transceiver	
+healthz21768881307392575810B£Á¹Ëœ¿Ÿƒ
+T
+0
+
+platform
+power-supply
+id1	
+healthz21768881307376346332B£Á¹Ë¶öÀ{
+c
+>"
+	interface
+nameethernet-1/46
+transceiver	
+healthz21768881307392609227B£Á¹Ë¥Ä¡ƒ
+b
+=!
+	interface
+nameethernet-1/9
+transceiver	
+healthz21768881307392545936B£Á¹ËêÕƒ
+c
+>"
+	interface
+nameethernet-1/27
+transceiver	
+healthz21768881307392577852B£Á¹Ë–ÏŸƒ
+c
+>"
+	interface
+nameethernet-1/18
+transceiver	
+healthz21768881307392562144B£Á¹ËºÔžƒ
+c
+>"
+	interface
+nameethernet-1/15
+transceiver	
+healthz21768881307392557019B£Á¹Ëµ¬žƒ

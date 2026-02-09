@@ -1,0 +1,42 @@
+all:
+  vars:
+    # The generated inventory is assumed to be used from the clab host.
+    # Hence no http proxy should be used. Therefore we make sure the http
+    # module does not attempt using any global http proxy.
+    ansible_httpapi_use_proxy: false
+  children:
+    linux:
+      hosts:
+        clab-evpn01-client1:
+          ansible_host: 10.200.0.21
+        clab-evpn01-client2:
+          ansible_host: 10.200.0.22
+        clab-evpn01-client3:
+          ansible_host: 10.200.0.23
+        clab-evpn01-client4:
+          ansible_host: 10.200.0.24
+    nokia_srlinux:
+      vars:
+        ansible_network_os: nokia.srlinux.srlinux
+        # default connection type for nodes of this kind
+        # feel free to override this in your inventory
+        ansible_connection: ansible.netcommon.httpapi
+        ansible_user: admin
+        ansible_password: NokiaSrl1!
+      hosts:
+        clab-evpn01-leaf101:
+          ansible_host: 10.200.0.11
+        clab-evpn01-leaf102:
+          ansible_host: 10.200.0.12
+        clab-evpn01-leaf201:
+          ansible_host: 10.200.0.13
+        clab-evpn01-leaf202:
+          ansible_host: 10.200.0.14
+        clab-evpn01-spine101:
+          ansible_host: 10.200.0.15
+        clab-evpn01-spine102:
+          ansible_host: 10.200.0.16
+        clab-evpn01-spine201:
+          ansible_host: 10.200.0.17
+        clab-evpn01-spine202:
+          ansible_host: 10.200.0.18
