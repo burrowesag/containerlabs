@@ -1,7 +1,5 @@
 
 
-
-
 LEAF101
 set / interface lag1 admin-state enable
 set / interface lag1 vlan-tagging true
@@ -15,8 +13,22 @@ set / interface lag1 lag lacp admin-key 11
 set / interface lag1 lag lacp system-id-mac 00:00:00:00:00:11
 set / interface lag1 lag lacp system-priority 11
 
+set / interface lag2 admin-state enable
+set / interface lag2 vlan-tagging true
+set / interface lag2 subinterface 0 type bridged
+set / interface lag2 subinterface 0 vlan encap untagged
+set / interface lag2 lag lag-type lacp
+set / interface lag2 lag member-speed 10G
+set / interface lag2 lag lacp interval SLOW
+set / interface lag2 lag lacp lacp-mode ACTIVE
+set / interface lag2 lag lacp admin-key 12
+set / interface lag2 lag lacp system-id-mac 01:00:00:00:00:11
+set / interface lag2 lag lacp system-priority 112
+
 set / interface ethernet-1/1 admin-state enable
 set / interface ethernet-1/1 ethernet aggregate-id lag1
+set / interface ethernet-1/2 admin-state enable
+set / interface ethernet-1/2 ethernet aggregate-id lag2
 ! set / interface ethernet-1/46 admin-state enable
 ! set / interface ethernet-1/46 description leaf101
 ! set / interface ethernet-1/47 admin-state enable
@@ -80,6 +92,7 @@ set / network-instance vrf-10 protocols bgp-vpn bgp-instance 1 route-target expo
 set / network-instance vrf-10 protocols bgp-vpn bgp-instance 1 route-target import-rt target:69000:5010
 set / network-instance vrf-20 type mac-vrf
 set / network-instance vrf-20 admin-state enable
+set / network-instance vrf-20 interface lag2.0
 set / network-instance vrf-20 vxlan-interface vxlan1.20
 set / network-instance vrf-20 protocols bgp-evpn bgp-instance 1 admin-state enable
 set / network-instance vrf-20 protocols bgp-evpn bgp-instance 1 vxlan-interface vxlan1.20
@@ -106,6 +119,18 @@ set / interface lag1 lag lacp lacp-mode ACTIVE
 set / interface lag1 lag lacp admin-key 11
 set / interface lag1 lag lacp system-id-mac 00:00:00:00:00:11
 set / interface lag1 lag lacp system-priority 11
+
+set / interface lag2 admin-state enable
+set / interface lag2 vlan-tagging true
+set / interface lag2 subinterface 0 type bridged
+set / interface lag2 subinterface 0 vlan encap untagged
+set / interface lag2 lag lag-type lacp
+set / interface lag2 lag member-speed 10G
+set / interface lag2 lag lacp interval SLOW
+set / interface lag2 lag lacp lacp-mode ACTIVE
+set / interface lag2 lag lacp admin-key 12
+set / interface lag2 lag lacp system-id-mac 01:00:00:00:00:11
+set / interface lag2 lag lacp system-priority 112
 
 set / interface ethernet-1/1 admin-state enable
 set / interface ethernet-1/1 ethernet aggregate-id lag1
@@ -172,6 +197,7 @@ set / network-instance vrf-10 protocols bgp-vpn bgp-instance 1 route-target expo
 set / network-instance vrf-10 protocols bgp-vpn bgp-instance 1 route-target import-rt target:69000:5010
 set / network-instance vrf-20 type mac-vrf
 set / network-instance vrf-20 admin-state enable
+set / network-instance vrf-20 interface lag2.0
 set / network-instance vrf-20 vxlan-interface vxlan1.20
 set / network-instance vrf-20 protocols bgp-evpn bgp-instance 1 admin-state enable
 set / network-instance vrf-20 protocols bgp-evpn bgp-instance 1 vxlan-interface vxlan1.20
@@ -198,9 +224,21 @@ set / interface lag1 lag lag-type lacp
 set / interface lag1 lag member-speed 10G
 set / interface lag1 lag lacp interval SLOW
 set / interface lag1 lag lacp lacp-mode ACTIVE
-set / interface lag1 lag lacp admin-key 12
+set / interface lag1 lag lacp admin-key 11
 set / interface lag1 lag lacp system-id-mac 00:00:00:00:00:12
 set / interface lag1 lag lacp system-priority 12
+
+set / interface lag2 admin-state enable
+set / interface lag2 vlan-tagging true
+set / interface lag2 subinterface 0 type bridged
+set / interface lag2 subinterface 0 vlan encap untagged
+set / interface lag2 lag lag-type lacp
+set / interface lag2 lag member-speed 10G
+set / interface lag2 lag lacp interval SLOW
+set / interface lag2 lag lacp lacp-mode ACTIVE
+set / interface lag2 lag lacp admin-key 12
+set / interface lag2 lag lacp system-id-mac 01:00:00:00:00:12
+set / interface lag2 lag lacp system-priority 112
 
 set / interface ethernet-1/1 admin-state enable
 set / interface ethernet-1/1 ethernet aggregate-id lag1
@@ -266,6 +304,7 @@ set / network-instance vrf-10 protocols bgp-vpn bgp-instance 1 route-target expo
 set / network-instance vrf-10 protocols bgp-vpn bgp-instance 1 route-target import-rt target:69000:5010
 set / network-instance vrf-20 type mac-vrf
 set / network-instance vrf-20 admin-state enable
+set / network-instance vrf-20 interface lag2.0
 set / network-instance vrf-20 vxlan-interface vxlan1.20
 set / network-instance vrf-20 protocols bgp-evpn bgp-instance 1 admin-state enable
 set / network-instance vrf-20 protocols bgp-evpn bgp-instance 1 vxlan-interface vxlan1.20
@@ -292,9 +331,21 @@ set / interface lag1 lag lag-type lacp
 set / interface lag1 lag member-speed 10G
 set / interface lag1 lag lacp interval SLOW
 set / interface lag1 lag lacp lacp-mode ACTIVE
-set / interface lag1 lag lacp admin-key 12
+set / interface lag1 lag lacp admin-key 11
 set / interface lag1 lag lacp system-id-mac 00:00:00:00:00:12
 set / interface lag1 lag lacp system-priority 12
+
+set / interface lag2 admin-state enable
+set / interface lag2 vlan-tagging true
+set / interface lag2 subinterface 0 type bridged
+set / interface lag2 subinterface 0 vlan encap untagged
+set / interface lag2 lag lag-type lacp
+set / interface lag2 lag member-speed 10G
+set / interface lag2 lag lacp interval SLOW
+set / interface lag2 lag lacp lacp-mode ACTIVE
+set / interface lag2 lag lacp admin-key 12
+set / interface lag2 lag lacp system-id-mac 01:00:00:00:00:12
+set / interface lag2 lag lacp system-priority 112
 
 set / interface ethernet-1/1 admin-state enable
 set / interface ethernet-1/1 ethernet aggregate-id lag1
@@ -360,6 +411,7 @@ set / network-instance vrf-10 protocols bgp-vpn bgp-instance 1 route-target expo
 set / network-instance vrf-10 protocols bgp-vpn bgp-instance 1 route-target import-rt target:69000:5010
 set / network-instance vrf-20 type mac-vrf
 set / network-instance vrf-20 admin-state enable
+set / network-instance vrf-20 interface lag2.0
 set / network-instance vrf-20 vxlan-interface vxlan1.20
 set / network-instance vrf-20 protocols bgp-evpn bgp-instance 1 admin-state enable
 set / network-instance vrf-20 protocols bgp-evpn bgp-instance 1 vxlan-interface vxlan1.20
@@ -553,6 +605,8 @@ set / network-instance default protocols bgp neighbor 10.102.202.0 peer-as 65102
 set / network-instance default protocols bgp neighbor 10.102.202.0 peer-group eBGP-underlay
 
 
+
+Notes: 
 
 Linux Configuration:
 ip link add bond0 type bond mode 802.3ad
