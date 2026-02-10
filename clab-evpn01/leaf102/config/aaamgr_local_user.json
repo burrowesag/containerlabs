@@ -7,7 +7,8 @@
    "failed_login_count": 0,
    "locked_out": false,
    "password_changed_after_first_login": false,
-   "password_update_time": "2026-02-10T12:48:00Z"
+   "password_update_time": "2026-02-10T17:24:13Z",
+   "last_successful_login_time": "2026-02-10T17:40:39Z"
   }
  },
  "ntp_sync": false,

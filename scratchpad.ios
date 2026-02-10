@@ -1,5 +1,7 @@
 
 
+
+
 LEAF101
 set / interface lag1 admin-state enable
 set / interface lag1 vlan-tagging true
@@ -13,26 +15,12 @@ set / interface lag1 lag lacp admin-key 11
 set / interface lag1 lag lacp system-id-mac 00:00:00:00:00:11
 set / interface lag1 lag lacp system-priority 11
 
-set / interface lag2 admin-state enable
-set / interface lag2 vlan-tagging true
-set / interface lag2 subinterface 0 type bridged
-set / interface lag2 subinterface 0 vlan encap untagged
-set / interface lag2 lag lag-type lacp
-set / interface lag2 lag member-speed 10G
-set / interface lag2 lag lacp interval SLOW
-set / interface lag2 lag lacp lacp-mode ACTIVE
-set / interface lag2 lag lacp admin-key 12
-set / interface lag2 lag lacp system-id-mac 01:00:00:00:00:11
-set / interface lag2 lag lacp system-priority 112
-
 set / interface ethernet-1/1 admin-state enable
 set / interface ethernet-1/1 ethernet aggregate-id lag1
-set / interface ethernet-1/2 admin-state enable
-set / interface ethernet-1/2 ethernet aggregate-id lag2
-! set / interface ethernet-1/46 admin-state enable
-! set / interface ethernet-1/46 description leaf101
-! set / interface ethernet-1/47 admin-state enable
-! set / interface ethernet-1/47 description leaf101
+!! set / interface ethernet-1/46 admin-state enable
+!! set / interface ethernet-1/46 description leaf101
+!! set / interface ethernet-1/47 admin-state enable
+!! set / interface ethernet-1/47 description leaf101
 set / interface ethernet-1/48 admin-state enable
 set / interface ethernet-1/48 description spine101
 set / interface ethernet-1/48 subinterface 0 ipv4 admin-state enable
@@ -41,26 +29,6 @@ set / interface ethernet-1/49 admin-state enable
 set / interface ethernet-1/49 description spine102
 set / interface ethernet-1/49 subinterface 0 ipv4 admin-state enable
 set / interface ethernet-1/49 subinterface 0 ipv4 address 10.102.0.1/31
-
-set / interface irb0 subinterface 10 admin-state enable
-set / interface irb0 subinterface 10 ipv4 admin-state enable
-set / interface irb0 subinterface 10 ipv4 address 192.168.10.1/24
-set / interface irb0 subinterface 10 ipv4 address 192.168.10.1/24 anycast-gw true
-set / interface irb0 subinterface 10 ipv4 arp timeout 300
-set / interface irb0 subinterface 10 ipv4 arp learn-unsolicited true
-set / interface irb0 subinterface 10 ipv4 arp host-route populate dynamic
-set / interface irb0 subinterface 10 ipv4 arp evpn advertise dynamic
-set / interface irb0 subinterface 10 anycast-gw
-set / interface irb0 subinterface 20 admin-state enable
-set / interface irb0 subinterface 20 ipv4 admin-state enable
-set / interface irb0 subinterface 20 ipv4 address 192.168.20.1/24
-set / interface irb0 subinterface 20 ipv4 address 192.168.20.1/24 anycast-gw true
-set / interface irb0 subinterface 20 ipv4 arp timeout 300
-set / interface irb0 subinterface 20 ipv4 arp learn-unsolicited true
-set / interface irb0 subinterface 20 ipv4 arp host-route populate dynamic
-set / interface irb0 subinterface 20 ipv4 arp evpn advertise dynamic
-set / interface irb0 subinterface 20 anycast-gw
-
 set / interface system0 admin-state enable
 set / interface system0 subinterface 0 ipv4 admin-state enable
 set / interface system0 subinterface 0 ipv4 address 10.0.0.1/32
@@ -75,7 +43,6 @@ set / routing-policy policy all default-action policy-result accept
 set / network-instance default interface ethernet-1/48.0
 set / network-instance default interface ethernet-1/49.0
 set / network-instance default interface system0.0
-set / network-instance default interface lag1.0
 set / network-instance default protocols bgp autonomous-system 60001
 set / network-instance default protocols bgp router-id 10.0.0.1
 set / network-instance default protocols bgp afi-safi ipv4-unicast admin-state enable
@@ -100,16 +67,9 @@ set / network-instance default protocols bgp neighbor 10.101.0.0 peer-as 65101
 set / network-instance default protocols bgp neighbor 10.101.0.0 peer-group eBGP-underlay
 set / network-instance default protocols bgp neighbor 10.102.0.0 peer-as 65102
 set / network-instance default protocols bgp neighbor 10.102.0.0 peer-group eBGP-underlay
-
-set / network-instance SYM_L3_ROUTING type ip-vrf
-set / network-instance SYM_L3_ROUTING admin-state enable
-set / network-instance SYM_L3_ROUTING interface irb0.10
-set / network-instance SYM_L3_ROUTING interface irb0.20
-
 set / network-instance vrf-10 type mac-vrf
 set / network-instance vrf-10 admin-state enable
 set / network-instance vrf-10 interface lag1.0
-set / network-instance vrf-10 interface irb0.10
 set / network-instance vrf-10 vxlan-interface vxlan1.10
 set / network-instance vrf-10 protocols bgp-evpn bgp-instance 1 admin-state enable
 set / network-instance vrf-10 protocols bgp-evpn bgp-instance 1 vxlan-interface vxlan1.10
@@ -119,8 +79,6 @@ set / network-instance vrf-10 protocols bgp-vpn bgp-instance 1 route-target expo
 set / network-instance vrf-10 protocols bgp-vpn bgp-instance 1 route-target import-rt target:69000:5010
 set / network-instance vrf-20 type mac-vrf
 set / network-instance vrf-20 admin-state enable
-set / network-instance vrf-20 interface lag2.0
-set / network-instance vrf-20 interface irb0.20
 set / network-instance vrf-20 vxlan-interface vxlan1.20
 set / network-instance vrf-20 protocols bgp-evpn bgp-instance 1 admin-state enable
 set / network-instance vrf-20 protocols bgp-evpn bgp-instance 1 vxlan-interface vxlan1.20
@@ -148,24 +106,12 @@ set / interface lag1 lag lacp admin-key 11
 set / interface lag1 lag lacp system-id-mac 00:00:00:00:00:11
 set / interface lag1 lag lacp system-priority 11
 
-set / interface lag2 admin-state enable
-set / interface lag2 vlan-tagging true
-set / interface lag2 subinterface 0 type bridged
-set / interface lag2 subinterface 0 vlan encap untagged
-set / interface lag2 lag lag-type lacp
-set / interface lag2 lag member-speed 10G
-set / interface lag2 lag lacp interval SLOW
-set / interface lag2 lag lacp lacp-mode ACTIVE
-set / interface lag2 lag lacp admin-key 12
-set / interface lag2 lag lacp system-id-mac 01:00:00:00:00:11
-set / interface lag2 lag lacp system-priority 112
-
 set / interface ethernet-1/1 admin-state enable
 set / interface ethernet-1/1 ethernet aggregate-id lag1
-! set / interface ethernet-1/46 admin-state enable
-! set / interface ethernet-1/46 description leaf101
-! set / interface ethernet-1/47 admin-state enable
-! set / interface ethernet-1/47 description leaf101
+!! set / interface ethernet-1/46 admin-state enable
+!! set / interface ethernet-1/46 description leaf101
+!! set / interface ethernet-1/47 admin-state enable
+!! set / interface ethernet-1/47 description leaf101
 set / interface ethernet-1/48 admin-state enable
 set / interface ethernet-1/48 description spine101
 set / interface ethernet-1/48 subinterface 0 ipv4 admin-state enable
@@ -174,26 +120,6 @@ set / interface ethernet-1/49 admin-state enable
 set / interface ethernet-1/49 description spine102
 set / interface ethernet-1/49 subinterface 0 ipv4 admin-state enable
 set / interface ethernet-1/49 subinterface 0 ipv4 address 10.102.0.3/31
-
-set / interface irb0 subinterface 10 admin-state enable
-set / interface irb0 subinterface 10 ipv4 admin-state enable
-set / interface irb0 subinterface 10 ipv4 address 192.168.10.1/24
-set / interface irb0 subinterface 10 ipv4 address 192.168.10.1/24 anycast-gw true
-set / interface irb0 subinterface 10 ipv4 arp timeout 300
-set / interface irb0 subinterface 10 ipv4 arp learn-unsolicited true
-set / interface irb0 subinterface 10 ipv4 arp host-route populate dynamic
-set / interface irb0 subinterface 10 ipv4 arp evpn advertise dynamic
-set / interface irb0 subinterface 10 anycast-gw
-set / interface irb0 subinterface 20 admin-state enable
-set / interface irb0 subinterface 20 ipv4 admin-state enable
-set / interface irb0 subinterface 20 ipv4 address 192.168.20.1/24
-set / interface irb0 subinterface 20 ipv4 address 192.168.20.1/24 anycast-gw true
-set / interface irb0 subinterface 20 ipv4 arp timeout 300
-set / interface irb0 subinterface 20 ipv4 arp learn-unsolicited true
-set / interface irb0 subinterface 20 ipv4 arp host-route populate dynamic
-set / interface irb0 subinterface 20 ipv4 arp evpn advertise dynamic
-set / interface irb0 subinterface 20 anycast-gw
-
 set / interface system0 admin-state enable
 set / interface system0 subinterface 0 ipv4 admin-state enable
 set / interface system0 subinterface 0 ipv4 address 10.0.0.2/32
@@ -208,7 +134,6 @@ set / routing-policy policy all default-action policy-result accept
 set / network-instance default interface ethernet-1/48.0
 set / network-instance default interface ethernet-1/49.0
 set / network-instance default interface system0.0
-set / network-instance default interface lag1.0
 set / network-instance default protocols bgp autonomous-system 60002
 set / network-instance default protocols bgp router-id 10.0.0.2
 set / network-instance default protocols bgp afi-safi ipv4-unicast admin-state enable
@@ -245,7 +170,6 @@ set / network-instance vrf-10 protocols bgp-vpn bgp-instance 1 route-target expo
 set / network-instance vrf-10 protocols bgp-vpn bgp-instance 1 route-target import-rt target:69000:5010
 set / network-instance vrf-20 type mac-vrf
 set / network-instance vrf-20 admin-state enable
-set / network-instance vrf-20 interface lag2.0
 set / network-instance vrf-20 vxlan-interface vxlan1.20
 set / network-instance vrf-20 protocols bgp-evpn bgp-instance 1 admin-state enable
 set / network-instance vrf-20 protocols bgp-evpn bgp-instance 1 vxlan-interface vxlan1.20
@@ -272,28 +196,16 @@ set / interface lag1 lag lag-type lacp
 set / interface lag1 lag member-speed 10G
 set / interface lag1 lag lacp interval SLOW
 set / interface lag1 lag lacp lacp-mode ACTIVE
-set / interface lag1 lag lacp admin-key 11
+set / interface lag1 lag lacp admin-key 12
 set / interface lag1 lag lacp system-id-mac 00:00:00:00:00:12
 set / interface lag1 lag lacp system-priority 12
 
-set / interface lag2 admin-state enable
-set / interface lag2 vlan-tagging true
-set / interface lag2 subinterface 0 type bridged
-set / interface lag2 subinterface 0 vlan encap untagged
-set / interface lag2 lag lag-type lacp
-set / interface lag2 lag member-speed 10G
-set / interface lag2 lag lacp interval SLOW
-set / interface lag2 lag lacp lacp-mode ACTIVE
-set / interface lag2 lag lacp admin-key 12
-set / interface lag2 lag lacp system-id-mac 01:00:00:00:00:12
-set / interface lag2 lag lacp system-priority 112
-
 set / interface ethernet-1/1 admin-state enable
 set / interface ethernet-1/1 ethernet aggregate-id lag1
-! set / interface ethernet-1/46 admin-state enable
-! set / interface ethernet-1/46 description leaf202
-! set / interface ethernet-1/47 admin-state enable
-! set / interface ethernet-1/47 description leaf202
+!! set / interface ethernet-1/46 admin-state enable
+!! set / interface ethernet-1/46 description leaf202
+!! set / interface ethernet-1/47 admin-state enable
+!! set / interface ethernet-1/47 description leaf202
 set / interface ethernet-1/48 admin-state enable
 set / interface ethernet-1/48 description spine201
 set / interface ethernet-1/48 subinterface 0 ipv4 admin-state enable
@@ -302,26 +214,6 @@ set / interface ethernet-1/49 admin-state enable
 set / interface ethernet-1/49 description spine202
 set / interface ethernet-1/49 subinterface 0 ipv4 admin-state enable
 set / interface ethernet-1/49 subinterface 0 ipv4 address 10.202.0.1/31
-
-set / interface irb0 subinterface 10 admin-state enable
-set / interface irb0 subinterface 10 ipv4 admin-state enable
-set / interface irb0 subinterface 10 ipv4 address 192.168.10.1/24
-set / interface irb0 subinterface 10 ipv4 address 192.168.10.1/24 anycast-gw true
-set / interface irb0 subinterface 10 ipv4 arp timeout 300
-set / interface irb0 subinterface 10 ipv4 arp learn-unsolicited true
-set / interface irb0 subinterface 10 ipv4 arp host-route populate dynamic
-set / interface irb0 subinterface 10 ipv4 arp evpn advertise dynamic
-set / interface irb0 subinterface 10 anycast-gw
-set / interface irb0 subinterface 20 admin-state enable
-set / interface irb0 subinterface 20 ipv4 admin-state enable
-set / interface irb0 subinterface 20 ipv4 address 192.168.20.1/24
-set / interface irb0 subinterface 20 ipv4 address 192.168.20.1/24 anycast-gw true
-set / interface irb0 subinterface 20 ipv4 arp timeout 300
-set / interface irb0 subinterface 20 ipv4 arp learn-unsolicited true
-set / interface irb0 subinterface 20 ipv4 arp host-route populate dynamic
-set / interface irb0 subinterface 20 ipv4 arp evpn advertise dynamic
-set / interface irb0 subinterface 20 anycast-gw
-
 set / interface system0 admin-state enable
 set / interface system0 subinterface 0 ipv4 admin-state enable
 set / interface system0 subinterface 0 ipv4 address 10.0.0.3/32
@@ -372,7 +264,6 @@ set / network-instance vrf-10 protocols bgp-vpn bgp-instance 1 route-target expo
 set / network-instance vrf-10 protocols bgp-vpn bgp-instance 1 route-target import-rt target:69000:5010
 set / network-instance vrf-20 type mac-vrf
 set / network-instance vrf-20 admin-state enable
-set / network-instance vrf-20 interface lag2.0
 set / network-instance vrf-20 vxlan-interface vxlan1.20
 set / network-instance vrf-20 protocols bgp-evpn bgp-instance 1 admin-state enable
 set / network-instance vrf-20 protocols bgp-evpn bgp-instance 1 vxlan-interface vxlan1.20
@@ -399,28 +290,16 @@ set / interface lag1 lag lag-type lacp
 set / interface lag1 lag member-speed 10G
 set / interface lag1 lag lacp interval SLOW
 set / interface lag1 lag lacp lacp-mode ACTIVE
-set / interface lag1 lag lacp admin-key 11
+set / interface lag1 lag lacp admin-key 12
 set / interface lag1 lag lacp system-id-mac 00:00:00:00:00:12
 set / interface lag1 lag lacp system-priority 12
 
-set / interface lag2 admin-state enable
-set / interface lag2 vlan-tagging true
-set / interface lag2 subinterface 0 type bridged
-set / interface lag2 subinterface 0 vlan encap untagged
-set / interface lag2 lag lag-type lacp
-set / interface lag2 lag member-speed 10G
-set / interface lag2 lag lacp interval SLOW
-set / interface lag2 lag lacp lacp-mode ACTIVE
-set / interface lag2 lag lacp admin-key 12
-set / interface lag2 lag lacp system-id-mac 01:00:00:00:00:12
-set / interface lag2 lag lacp system-priority 112
-
 set / interface ethernet-1/1 admin-state enable
 set / interface ethernet-1/1 ethernet aggregate-id lag1
-! set / interface ethernet-1/46 admin-state enable
-! set / interface ethernet-1/46 description leaf201
-! set / interface ethernet-1/47 admin-state enable
-! set / interface ethernet-1/47 description leaf201
+!! set / interface ethernet-1/46 admin-state enable
+!! set / interface ethernet-1/46 description leaf201
+!! set / interface ethernet-1/47 admin-state enable
+!! set / interface ethernet-1/47 description leaf201
 set / interface ethernet-1/48 admin-state enable
 set / interface ethernet-1/48 description spine101
 set / interface ethernet-1/48 subinterface 0 ipv4 admin-state enable
@@ -429,26 +308,6 @@ set / interface ethernet-1/49 admin-state enable
 set / interface ethernet-1/49 description spine102
 set / interface ethernet-1/49 subinterface 0 ipv4 admin-state enable
 set / interface ethernet-1/49 subinterface 0 ipv4 address 10.202.0.3/31
-
-set / interface irb0 subinterface 10 admin-state enable
-set / interface irb0 subinterface 10 ipv4 admin-state enable
-set / interface irb0 subinterface 10 ipv4 address 192.168.10.1/24
-set / interface irb0 subinterface 10 ipv4 address 192.168.10.1/24 anycast-gw true
-set / interface irb0 subinterface 10 ipv4 arp timeout 300
-set / interface irb0 subinterface 10 ipv4 arp learn-unsolicited true
-set / interface irb0 subinterface 10 ipv4 arp host-route populate dynamic
-set / interface irb0 subinterface 10 ipv4 arp evpn advertise dynamic
-set / interface irb0 subinterface 10 anycast-gw
-set / interface irb0 subinterface 20 admin-state enable
-set / interface irb0 subinterface 20 ipv4 admin-state enable
-set / interface irb0 subinterface 20 ipv4 address 192.168.20.1/24
-set / interface irb0 subinterface 20 ipv4 address 192.168.20.1/24 anycast-gw true
-set / interface irb0 subinterface 20 ipv4 arp timeout 300
-set / interface irb0 subinterface 20 ipv4 arp learn-unsolicited true
-set / interface irb0 subinterface 20 ipv4 arp host-route populate dynamic
-set / interface irb0 subinterface 20 ipv4 arp evpn advertise dynamic
-set / interface irb0 subinterface 20 anycast-gw
-
 set / interface system0 admin-state enable
 set / interface system0 subinterface 0 ipv4 admin-state enable
 set / interface system0 subinterface 0 ipv4 address 10.0.0.4/32
@@ -499,7 +358,6 @@ set / network-instance vrf-10 protocols bgp-vpn bgp-instance 1 route-target expo
 set / network-instance vrf-10 protocols bgp-vpn bgp-instance 1 route-target import-rt target:69000:5010
 set / network-instance vrf-20 type mac-vrf
 set / network-instance vrf-20 admin-state enable
-set / network-instance vrf-20 interface lag2.0
 set / network-instance vrf-20 vxlan-interface vxlan1.20
 set / network-instance vrf-20 protocols bgp-evpn bgp-instance 1 admin-state enable
 set / network-instance vrf-20 protocols bgp-evpn bgp-instance 1 vxlan-interface vxlan1.20
@@ -693,60 +551,6 @@ set / network-instance default protocols bgp neighbor 10.102.202.0 peer-as 65102
 set / network-instance default protocols bgp neighbor 10.102.202.0 peer-group eBGP-underlay
 
 
-borderleaf101
-
-set / interface ethernet-1/48 admin-state enable
-set / interface ethernet-1/48 description spine201
-set / interface ethernet-1/48 subinterface 0 ipv4 admin-state enable
-set / interface ethernet-1/48 subinterface 0 ipv4 address 10.201.0.5/31
-set / interface ethernet-1/49 admin-state enable
-set / interface ethernet-1/49 description spine202
-set / interface ethernet-1/49 subinterface 0 ipv4 admin-state enable
-set / interface ethernet-1/49 subinterface 0 ipv4 address 10.202.0.5/31
-
-set / interface system0 admin-state enable
-set / interface system0 subinterface 0 ipv4 admin-state enable
-set / interface system0 subinterface 0 ipv4 address 10.0.0.9/32
-
-set / routing-policy policy all default-action policy-result accept
-
-set / network-instance default interface ethernet-1/48.0
-set / network-instance default interface ethernet-1/49.0
-set / network-instance default interface system0.0
-set / network-instance default protocols bgp autonomous-system 60005
-set / network-instance default protocols bgp router-id 10.0.0.9
-set / network-instance default protocols bgp afi-safi ipv4-unicast admin-state enable
-set / network-instance default protocols bgp group eBGP-underlay export-policy [ all ]
-set / network-instance default protocols bgp group eBGP-underlay import-policy [ all ]
-set / network-instance default protocols bgp group iBGP-overlay export-policy [ all ]
-set / network-instance default protocols bgp group iBGP-overlay import-policy [ all ]
-set / network-instance default protocols bgp group iBGP-overlay afi-safi evpn admin-state enable
-set / network-instance default protocols bgp group iBGP-overlay afi-safi ipv4-unicast admin-state disable
-set / network-instance default protocols bgp group iBGP-overlay local-as as-number 69000
-set / network-instance default protocols bgp group iBGP-overlay timers minimum-advertisement-interval 1
-set / network-instance default protocols bgp neighbor 10.0.0.2 peer-as 69000
-set / network-instance default protocols bgp neighbor 10.0.0.2 peer-group iBGP-overlay
-set / network-instance default protocols bgp neighbor 10.0.0.2 transport local-address 10.0.0.9
-set / network-instance default protocols bgp neighbor 10.0.0.3 peer-as 69000
-set / network-instance default protocols bgp neighbor 10.0.0.3 peer-group iBGP-overlay
-set / network-instance default protocols bgp neighbor 10.0.0.3 transport local-address 10.0.0.9
-set / network-instance default protocols bgp neighbor 10.0.0.4 peer-as 69000
-set / network-instance default protocols bgp neighbor 10.0.0.4 peer-group iBGP-overlay
-set / network-instance default protocols bgp neighbor 10.0.0.4 transport local-address 10.0.0.9
-set / network-instance default protocols bgp neighbor 10.0.0.10 peer-as 69000
-set / network-instance default protocols bgp neighbor 10.0.0.10 peer-group iBGP-overlay
-set / network-instance default protocols bgp neighbor 10.0.0.10 transport local-address 10.0.0.9
-set / network-instance default protocols bgp neighbor 10.201.0.4 peer-as 65201
-set / network-instance default protocols bgp neighbor 10.201.0.4 peer-group eBGP-underlay
-set / network-instance default protocols bgp neighbor 10.202.0.4 peer-as 65202
-set / network-instance default protocols bgp neighbor 10.202.0.4 peer-group eBGP-underlay
-
-
-
-
-
----
-Notes: 
 
 Linux Configuration:
 ip link add bond0 type bond mode 802.3ad
@@ -762,7 +566,7 @@ ip link set bond0 up
 
 
 
----
+
 Verification:
 
 - Route Type 3 (RT3) in EVPN, known as the Inclusive Multicast Ethernet Tag (IMET) route, is essential for enabling Broadcast, Unknown Unicast, and Multicast (BUM) traffic forwarding across a network. It enables VTEPs (VXLAN Tunnel Endpoints) to dynamically discover each other and set up flooding tunnels for specific VNIs. 

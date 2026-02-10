@@ -3,6 +3,6 @@
  "chassis_serial_number": "Sim Serial No.",
  "last_boot_reason": "REASON_UNSET",
  "standby_ready": false,
- "file_written_at_unix_time": "2026-02-10T12:47:33.511Z",
- "file_written_at_unix_time_ns": "1770727653511945141"
+ "file_written_at_unix_time": "2026-02-10T17:38:15.343Z",
+ "file_written_at_unix_time_ns": "1770745095343850906"
 }
