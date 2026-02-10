@@ -4,10 +4,10 @@
       "generated-by": "SRLINUX",
       "name": "",
       "comment": "",
-      "created": "2026-02-09T19:09:22.296Z",
+      "created": "2026-02-10T12:47:39.103Z",
       "release": "v24.10.6",
       "enabled-yang-features": ["srl_nokia-features:aaa-spiffe-id", "srl_nokia-features:aaa-superuser", "srl_nokia-features:acl-cpm-filter-type-mac", "srl_nokia-features:acl-filter-allowed-on-irb-interfaces", "srl_nokia-features:acl-filter-allowed-on-l2-interfaces", "srl_nokia-features:acl-ip-prefix-list", "srl_nokia-features:acl-policer", "srl_nokia-features:acl-subinterface-entry-statistics", "srl_nokia-features:admin-user-roles", "srl_nokia-features:anycast-gw", "srl_nokia-features:arp-nd-datapath-programming", "srl_nokia-features:backplane-facing-capacity", "srl_nokia-features:bfd", "srl_nokia-features:bgp-add-paths", "srl_nokia-features:bgp-afi-safi-policy", "srl_nokia-features:bgp-auth-password", "srl_nokia-features:bgp-cfg-afi-safi-list", "srl_nokia-features:bgp-graceful-restart-gaps", "srl_nokia-features:bgp-import-export-policy-leaflist", "srl_nokia-features:bgp-ipv6-next-hop-tunnel-resolution", "srl_nokia-features:bgp-local-as-container-iso-list", "srl_nokia-features:bgp-max-ecmp-hash-buckets", "srl_nokia-features:bgp-mtu-discovery", "srl_nokia-features:bgp-multipath-maximum-paths", "srl_nokia-features:bgp-multipath-maximum-paths-limit-128", "srl_nokia-features:bgp-prefix-limit", "srl_nokia-features:bgp-prefix-limit-last-exceeded", "srl_nokia-features:bgp-prefix-limit-received", "srl_nokia-features:bgp-restart-max-wait", "srl_nokia-features:bgp-rib-afi-safi-list", "srl_nokia-features:bgp-rib-afi-safi-list-for-evpn", "srl_nokia-features:bgp-rib-afi-safi-route", "srl_nokia-features:bgp-rtc", "srl_nokia-features:bgp-single-hop-connected-check", "srl_nokia-features:bgp-unnumbered-peers", "srl_nokia-features:bridged", "srl_nokia-features:bt-split-horizon-groups", "srl_nokia-features:chassis-vertical-orientation", "srl_nokia-features:cli-plugin-authorization", "srl_nokia-features:combined-bgp-ecmp", "srl_nokia-features:config-l2-mtu-default", "srl_nokia-features:config-sub-if-l2-mtu", "srl_nokia-features:dac-link-training", "srl_nokia-features:dhcp-relay-fqdn", "srl_nokia-features:dot1q-vlan-ranges", "srl_nokia-features:dynamic-tcam", "srl_nokia-features:event-handler", "srl_nokia-features:evpn", "srl_nokia-features:evpn-ifl-unequal-ecmp", "srl_nokia-features:evpn-mh", "srl_nokia-features:evpn-mh-ip-aliasing", "srl_nokia-features:evpn-mh-multicast-non-df-tcam-resource", "srl_nokia-features:evpn-mh-virtual-es", "srl_nokia-features:evpn-route-internal-tags", "srl_nokia-features:factory-reset", "srl_nokia-features:fib-programming-progress", "srl_nokia-features:fixed", "srl_nokia-features:gnmi-extensions", "srl_nokia-features:gnmi-services", "srl_nokia-features:gnoi-bgp", "srl_nokia-features:gnoi-export-protos", "srl_nokia-features:gnoi-healthz", "srl_nokia-features:gnsi-accounting", "srl_nokia-features:gnsi-authz", "srl_nokia-features:gnsi-certz", "srl_nokia-features:gnsi-credentialz", "srl_nokia-features:gnsi-pathz", "srl_nokia-features:grpc-server", "srl_nokia-features:grpc-server-max-concurrent-streams", "srl_nokia-features:icmp-rate-control", "srl_nokia-features:igmp", "srl_nokia-features:igmp-snooping", "srl_nokia-features:ingress-subif-policing", "srl_nokia-features:inter-as-nhsrr-ipvpn", "srl_nokia-features:interface-evpn-internal-tags", "srl_nokia-features:interface-references", "srl_nokia-features:internal-tags", "srl_nokia-features:ip-acl-dscp-set", "srl_nokia-features:ip-qos-multifield", "srl_nokia-features:ipv4-unnumbered", "srl_nokia-features:ipvpn-route-internal-tags", "srl_nokia-features:isis-level-passive", "srl_nokia-features:isis-lsdb", "srl_nokia-features:isis-mi", "srl_nokia-features:isis-mt", "srl_nokia-features:isis-nsf", "srl_nokia-features:l2-proxy-arp", "srl_nokia-features:l2-proxy-arp-nd-control-flood-on-evpn", "srl_nokia-features:l2-proxy-arp-nd-route-internal-tags", "srl_nokia-features:l2-proxy-nd", "srl_nokia-features:l2cp-transparency", "srl_nokia-features:l3-proxy-arp", "srl_nokia-features:l3-proxy-arp-irb", "srl_nokia-features:l3-proxy-nd", "srl_nokia-features:l3-proxy-nd-irb", "srl_nokia-features:lacp-fallback", "srl_nokia-features:lag", "srl_nokia-features:lag-forwarding-viable", "srl_nokia-features:license", "srl_nokia-features:longest-prefix-match", "srl_nokia-features:maintenance-mode-improvements", "srl_nokia-features:mcast-route-policy", "srl_nokia-features:mirror-dest-local", "srl_nokia-features:mirror-dest-remote", "srl_nokia-features:mirror-dest-remote-tunnel-encap-l2ogre", "srl_nokia-features:mirror-source-acl", "srl_nokia-features:mirror-source-intf", "srl_nokia-features:mirror-source-subintf", "srl_nokia-features:mirroring", "srl_nokia-features:mirroring-intf-stats", "srl_nokia-features:mld", "srl_nokia-features:mld-snooping", "srl_nokia-features:named-queues-and-named-fcs", "srl_nokia-features:ndk-auto-telemetry-state", "srl_nokia-features:ndk-disable-caching", "srl_nokia-features:netconf", "srl_nokia-features:nhsrr-evpn", "srl_nokia-features:openconfig", "srl_nokia-features:packet-tracer", "srl_nokia-features:pim", "srl_nokia-features:platform-7220-d2", "srl_nokia-features:policy-based-forwarding-dscp-ip-protocol", "srl_nokia-features:policy-based-forwarding-nh-transport", "srl_nokia-features:port-fec-clause74", "srl_nokia-features:port-speed-100G", "srl_nokia-features:port-speed-10G", "srl_nokia-features:port-speed-1G", "srl_nokia-features:port-speed-25G", "srl_nokia-features:port-speed-40G", "srl_nokia-features:qos", "srl_nokia-features:qos-dot1p-classifier-policy", "srl_nokia-features:qos-dot1p-rewrite-policy", "srl_nokia-features:qos-drop-probability", "srl_nokia-features:qos-dscp-classifier-policy", "srl_nokia-features:qos-dscp-rewrite-policy", "srl_nokia-features:qos-ecn", "srl_nokia-features:qos-irb-subinterface", "srl_nokia-features:qos-management-protocols-dscp", "srl_nokia-features:qos-multicast-queue", "srl_nokia-features:qos-queue-high-threshold", "srl_nokia-features:qos-queue-management-profile", "srl_nokia-features:qos-rewrite-dot1p", "srl_nokia-features:qos-scheduler-policies", "srl_nokia-features:qos-unicast-queue", "srl_nokia-features:qos-vxlan-classifier-policy", "srl_nokia-features:qos-wred-traffic-type-tcp", "srl_nokia-features:ra-guard", "srl_nokia-features:radius-source-address", "srl_nokia-features:reload-delay", "srl_nokia-features:route-leaking", "srl_nokia-features:routing-policy-bgp-med", "srl_nokia-features:routing-policy-bgp-next-hop-self-action", "srl_nokia-features:routing-policy-bgp-next-hop-set-action", "srl_nokia-features:routing-policy-community-match-set-options", "srl_nokia-features:routing-policy-match-protocol-redefine", "srl_nokia-features:routing-policy-named-statements", "srl_nokia-features:routing-policy-next-policy", "srl_nokia-features:routing-policy-next-statement", "srl_nokia-features:routing-policy-preference-action", "srl_nokia-features:routing-policy-tag-set-match-options", "srl_nokia-features:segment-routing-adjacency-sid", "srl_nokia-features:segment-routing-shared-sid", "srl_nokia-features:sflow", "srl_nokia-features:show-acl-aclfilter", "srl_nokia-features:snmp-counters", "srl_nokia-features:snmp-over-tcp", "srl_nokia-features:snmp-tools-trap", "srl_nokia-features:snmp-traps", "srl_nokia-features:snmp-v3", "srl_nokia-features:static-route-tag-set", "srl_nokia-features:static-route-tag-value", "srl_nokia-features:storm-control", "srl_nokia-features:storm-control-action", "srl_nokia-features:subif-acl-policer", "srl_nokia-features:subif-policer", "srl_nokia-features:system-forwarding-mode", "srl_nokia-features:system-hash-seed-from-mac", "srl_nokia-features:system-resource-tunnels", "srl_nokia-features:system-resource-utilization", "srl_nokia-features:system-resource-vp-lag-groups", "srl_nokia-features:tacacs-source-address", "srl_nokia-features:trident3", "srl_nokia-features:unequal-ecmp", "srl_nokia-features:unified-forwarding-tables", "srl_nokia-features:virtual-ip-discovery", "srl_nokia-features:vlan-id-optional", "srl_nokia-features:vlan-tpid", "srl_nokia-features:vxlan", "srl_nokia-features:vxlan-stats", "srl_nokia-features:warm-reboot"],
-      "checksum": "4282c54b363c0562$7aba19de22cc6b492ca1bb4c938e3116b19aabf9"
+      "checksum": "9cd7f6f7afd19c5f$ebc1d5b715b8a440c5026feda4e6c7fd55addced"
     },
     "build": {
       "git-branch": "SRL_24_10_B1",
@@ -1182,119 +1182,8 @@
       }
     ]
   },
-  "_annotate": "ACL rules allowing incoming tcp/57411 for the eda-discovery grpc server\nset / network-instance SYM_L3_ROUTING vxlan-interface vxlan1.20\nset / network-instance SYM_L3_ROUTING protocols bgp-evpn bgp-instance 1 vxlan-interface vxlan1.20\nset / network-instance SYM_L3_ROUTING protocols bgp-evpn bgp-instance 1 evi 5020\nset / network-instance SYM_L3_ROUTING protocols bgp-evpn bgp-instance 1 ecmp 2\nset / network-instance SYM_L3_ROUTING protocols bgp-vpn bgp-instance 1 route-target export-rt target:69000:5020\nset / network-instance SYM_L3_ROUTING protocols bgp-vpn bgp-instance 1 route-target import-rt target:69000:5020",
+  "_annotate": "ACL rules allowing incoming tcp/57411 for the eda-discovery grpc server",
   "srl_nokia-network-instance:network-instance": [
-    {
-      "name": "SYM_L3_ROUTING",
-      "type": "srl_nokia-network-instance:ip-vrf",
-      "admin-state": "enable",
-      "interface": [
-        {
-          "name": "irb0.10"
-        },
-        {
-          "name": "irb0.20"
-        }
-      ]
-    },
-    {
-      "name": "default",
-      "interface": [
-        {
-          "name": "ethernet-1/48.0"
-        },
-        {
-          "name": "ethernet-1/49.0"
-        },
-        {
-          "name": "system0.0"
-        }
-      ],
-      "protocols": {
-        "srl_nokia-bgp:bgp": {
-          "autonomous-system": 60001,
-          "router-id": "10.0.0.1",
-          "afi-safi": [
-            {
-              "afi-safi-name": "srl_nokia-common:ipv4-unicast",
-              "admin-state": "enable"
-            }
-          ],
-          "group": [
-            {
-              "group-name": "eBGP-underlay",
-              "export-policy": [
-                "all"
-              ],
-              "import-policy": [
-                "all"
-              ]
-            },
-            {
-              "group-name": "iBGP-overlay",
-              "export-policy": [
-                "all"
-              ],
-              "import-policy": [
-                "all"
-              ],
-              "afi-safi": [
-                {
-                  "afi-safi-name": "srl_nokia-common:evpn",
-                  "admin-state": "enable"
-                },
-                {
-                  "afi-safi-name": "srl_nokia-common:ipv4-unicast",
-                  "admin-state": "disable"
-                }
-              ],
-              "local-as": {
-                "as-number": 69000
-              },
-              "timers": {
-                "minimum-advertisement-interval": 1
-              }
-            }
-          ],
-          "neighbor": [
-            {
-              "peer-address": "10.0.0.2",
-              "peer-as": 69000,
-              "peer-group": "iBGP-overlay",
-              "transport": {
-                "local-address": "10.0.0.1"
-              }
-            },
-            {
-              "peer-address": "10.0.0.3",
-              "peer-as": 69000,
-              "peer-group": "iBGP-overlay",
-              "transport": {
-                "local-address": "10.0.0.1"
-              }
-            },
-            {
-              "peer-address": "10.0.0.4",
-              "peer-as": 69000,
-              "peer-group": "iBGP-overlay",
-              "transport": {
-                "local-address": "10.0.0.1"
-              }
-            },
-            {
-              "peer-address": "10.101.0.0",
-              "peer-as": 65101,
-              "peer-group": "eBGP-underlay"
-            },
-            {
-              "peer-address": "10.102.0.0",
-              "peer-as": 65102,
-              "peer-group": "eBGP-underlay"
-            }
-          ]
-        }
-      }
-    },
     {
       "name": "mgmt",
       "type": "srl_nokia-network-instance:ip-vrf",
@@ -1312,283 +1201,32 @@
           "export-neighbors": true
         }
       }
-    },
-    {
-      "name": "vrf-10",
-      "type": "srl_nokia-network-instance:mac-vrf",
-      "admin-state": "enable",
-      "interface": [
-        {
-          "name": "irb0.10"
-        },
-        {
-          "name": "lag1.0"
-        }
-      ],
-      "vxlan-interface": [
-        {
-          "name": "vxlan1.10"
-        }
-      ],
-      "protocols": {
-        "bgp-evpn": {
-          "srl_nokia-bgp-evpn:bgp-instance": [
-            {
-              "id": 1,
-              "admin-state": "enable",
-              "vxlan-interface": "vxlan1.10",
-              "evi": 5010,
-              "ecmp": 2
-            }
-          ]
-        },
-        "srl_nokia-bgp-vpn:bgp-vpn": {
-          "bgp-instance": [
-            {
-              "id": 1,
-              "route-target": {
-                "export-rt": "target:69000:5010",
-                "import-rt": "target:69000:5010"
-              }
-            }
-          ]
-        }
-      }
-    },
-    {
-      "name": "vrf-20",
-      "type": "srl_nokia-network-instance:mac-vrf",
-      "admin-state": "enable",
-      "interface": [
-        {
-          "name": "irb0.20"
-        },
-        {
-          "name": "lag2.0"
-        }
-      ],
-      "vxlan-interface": [
-        {
-          "name": "vxlan1.20"
-        }
-      ],
-      "protocols": {
-        "bgp-evpn": {
-          "srl_nokia-bgp-evpn:bgp-instance": [
-            {
-              "id": 1,
-              "admin-state": "enable",
-              "vxlan-interface": "vxlan1.20",
-              "evi": 5020,
-              "ecmp": 2
-            }
-          ]
-        },
-        "srl_nokia-bgp-vpn:bgp-vpn": {
-          "bgp-instance": [
-            {
-              "id": 1,
-              "route-target": {
-                "export-rt": "target:69000:5020",
-                "import-rt": "target:69000:5020"
-              }
-            }
-          ]
-        }
-      }
     }
   ],
   "srl_nokia-interfaces:interface": [
     {
       "name": "ethernet-1/1",
-      "admin-state": "enable",
-      "ethernet": {
-        "aggregate-id": "lag1"
-      }
+      "admin-state": "enable"
     },
     {
       "name": "ethernet-1/2",
-      "admin-state": "enable",
-      "ethernet": {
-        "aggregate-id": "lag2"
-      }
+      "admin-state": "enable"
     },
     {
       "name": "ethernet-1/46",
-      "description": "leaf102",
       "admin-state": "enable"
     },
     {
       "name": "ethernet-1/47",
-      "description": "leaf102",
       "admin-state": "enable"
     },
     {
       "name": "ethernet-1/48",
-      "description": "spine101",
-      "admin-state": "enable",
-      "subinterface": [
-        {
-          "index": 0,
-          "ipv4": {
-            "admin-state": "enable",
-            "address": [
-              {
-                "ip-prefix": "10.101.0.1/31"
-              }
-            ]
-          }
-        }
-      ]
+      "admin-state": "enable"
     },
     {
       "name": "ethernet-1/49",
-      "description": "spine102",
-      "admin-state": "enable",
-      "subinterface": [
-        {
-          "index": 0,
-          "ipv4": {
-            "admin-state": "enable",
-            "address": [
-              {
-                "ip-prefix": "10.102.0.1/31"
-              }
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "name": "irb0",
-      "subinterface": [
-        {
-          "index": 10,
-          "admin-state": "enable",
-          "ipv4": {
-            "admin-state": "enable",
-            "address": [
-              {
-                "ip-prefix": "192.168.10.1/24",
-                "anycast-gw": true
-              }
-            ],
-            "srl_nokia-interfaces-nbr:arp": {
-              "timeout": 300,
-              "learn-unsolicited": true,
-              "host-route": {
-                "populate": [
-                  {
-                    "route-type": "dynamic"
-                  }
-                ]
-              },
-              "srl_nokia-interfaces-nbr-evpn:evpn": {
-                "advertise": [
-                  {
-                    "route-type": "dynamic"
-                  }
-                ]
-              }
-            }
-          },
-          "anycast-gw": {
-            
-          }
-        },
-        {
-          "index": 20,
-          "admin-state": "enable",
-          "ipv4": {
-            "admin-state": "enable",
-            "address": [
-              {
-                "ip-prefix": "192.168.20.1/24",
-                "anycast-gw": true
-              }
-            ],
-            "srl_nokia-interfaces-nbr:arp": {
-              "timeout": 300,
-              "learn-unsolicited": true,
-              "host-route": {
-                "populate": [
-                  {
-                    "route-type": "dynamic"
-                  }
-                ]
-              },
-              "srl_nokia-interfaces-nbr-evpn:evpn": {
-                "advertise": [
-                  {
-                    "route-type": "dynamic"
-                  }
-                ]
-              }
-            }
-          },
-          "anycast-gw": {
-            
-          }
-        }
-      ]
-    },
-    {
-      "name": "lag1",
-      "admin-state": "enable",
-      "srl_nokia-interfaces-vlans:vlan-tagging": true,
-      "subinterface": [
-        {
-          "index": 0,
-          "type": "srl_nokia-interfaces:bridged",
-          "srl_nokia-interfaces-vlans:vlan": {
-            "encap": {
-              "untagged": {
-                
-              }
-            }
-          }
-        }
-      ],
-      "srl_nokia-interfaces-lag:lag": {
-        "lag-type": "lacp",
-        "member-speed": "10G",
-        "srl_nokia-lacp:lacp": {
-          "interval": "SLOW",
-          "lacp-mode": "ACTIVE",
-          "admin-key": 11,
-          "system-id-mac": "00:00:00:00:00:11",
-          "system-priority": 11
-        }
-      }
-    },
-    {
-      "name": "lag2",
-      "admin-state": "enable",
-      "srl_nokia-interfaces-vlans:vlan-tagging": true,
-      "subinterface": [
-        {
-          "index": 0,
-          "type": "srl_nokia-interfaces:bridged",
-          "srl_nokia-interfaces-vlans:vlan": {
-            "encap": {
-              "untagged": {
-                
-              }
-            }
-          }
-        }
-      ],
-      "srl_nokia-interfaces-lag:lag": {
-        "lag-type": "lacp",
-        "member-speed": "10G",
-        "srl_nokia-lacp:lacp": {
-          "interval": "SLOW",
-          "lacp-mode": "ACTIVE",
-          "admin-key": 12,
-          "system-id-mac": "01:00:00:00:00:11",
-          "system-priority": 112
-        }
-      }
+      "admin-state": "enable"
     },
     {
       "name": "mgmt0",
@@ -1608,23 +1246,6 @@
             "srl_nokia-interfaces-ip-dhcp:dhcp-client": {
               
             }
-          }
-        }
-      ]
-    },
-    {
-      "name": "system0",
-      "admin-state": "enable",
-      "subinterface": [
-        {
-          "index": 0,
-          "ipv4": {
-            "admin-state": "enable",
-            "address": [
-              {
-                "ip-prefix": "10.0.0.1/32"
-              }
-            ]
           }
         }
       ]
@@ -3686,8 +3307,8 @@
       "server-profile": [
         {
           "name": "clab-profile",
-          "key": "$aes1$ATRk3wyzeOBx2G8=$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",
-          "certificate": "-----BEGIN CERTIFICATE-----\nMIIDyjCCArKgAwIBAgICBnowDQYJKoZIhvcNAQELBQAwUjELMAkGA1UEBhMCVVMx\nCTAHBgNVBAcTADEVMBMGA1UEChMMY29udGFpbmVybGFiMQkwBwYDVQQLEwAxFjAU\nBgNVBAMTDWV2cG4wMSBsYWIgQ0EwHhcNMjYwMTE5MTY0NTQyWhcNMjcwMTE5MTY0\nNTQyWjBWMQswCQYDVQQGEwJVUzEJMAcGA1UEBxMAMRUwEwYDVQQKEwxjb250YWlu\nZXJsYWIxCTAHBgNVBAsTADEaMBgGA1UEAxMRbGVhZjEwMS5ldnBuMDEuaW8wggEi\nMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQDMnb6HLG1H0zTxmr/MvlwYm635\n9BJiMeDkED6UDt3Omm13PauniA+pVx0X9YxkhWiNhYtQ75r0vErAJjgQwPadAJXn\n5vOVsloQ2M2cawrNKgUUbxf+b77ywxSyJfjhFbtyu+FLlRbnQke9x6Ut0YVwvEg/\nxfCCvNI9MsOcCavAWC6GAf94MTAM67NtFJoMP4pLiQBNhkTUM8qeTftexafAfwY5\nHkWW15qJ3pvporM3qwvPaB3mpGshP5H3x2g9KPA+lJyCdJiPl6GKWfO/ceHN4KWP\n7n35X5rY7su3w1dOXwBHd6AOyi4StsJagCssXLxYK3RHTiXx/KLsDxo5GzatAgMB\nAAGjgaUwgaIwDgYDVR0PAQH/BAQDAgWgMB0GA1UdJQQWMBQGCCsGAQUFBwMCBggr\nBgEFBQcDATAOBgNVHQ4EBwQFAQIDBAYwHwYDVR0jBBgwFoAUcosUFprtrBpSuRQg\nCRMtpU63VxQwQAYDVR0RBDkwN4IHbGVhZjEwMYITY2xhYi1ldnBuMDEtbGVhZjEw\nMYIRbGVhZjEwMS5ldnBuMDEuaW+HBArIAAswDQYJKoZIhvcNAQELBQADggEBAA4i\nJszgOZ+6j7+PEQBoe+C+QxYWzrmVCQdvNha1dxTBAODjf/Y4BRKmvgvtLumbB1Lz\nKZSmsx3sOSJqbKMkjiR6KsSjxBMnGryXLT96F1I1y66rKu8yxRk0ef/+WF+VXyvx\nxQMzbjGGCXXh1nFQjYU/Cu71uAemp80z+NJFw7GnSrpOHlXr45sOi6pjL8uqlkxh\nCtGAGBC6otK3gleQ1/XUCoVULf60neMrwBRRJNFOfvkFeovg4JIy8cmLoexzmXBj\nn9Srlj7/4m/TQ6YJWJPh15wZFhyz8ocvLL0mLckpV22jdwPRzSoZxJest1LeMGTm\nSCdeRU62uvNDQJaX3c0=\n-----END CERTIFICATE-----\n",
+          "key": "$aes1$ATSXogFKfe4oDm8=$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",
+          "certificate": "-----BEGIN CERTIFICATE-----\nMIIDyjCCArKgAwIBAgICBnowDQYJKoZIhvcNAQELBQAwUjELMAkGA1UEBhMCVVMx\nCTAHBgNVBAcTADEVMBMGA1UEChMMY29udGFpbmVybGFiMQkwBwYDVQQLEwAxFjAU\nBgNVBAMTDWV2cG4wMSBsYWIgQ0EwHhcNMjYwMjEwMTI0NzI2WhcNMjcwMjEwMTI0\nNzI2WjBWMQswCQYDVQQGEwJVUzEJMAcGA1UEBxMAMRUwEwYDVQQKEwxjb250YWlu\nZXJsYWIxCTAHBgNVBAsTADEaMBgGA1UEAxMRbGVhZjEwMS5ldnBuMDEuaW8wggEi\nMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQC17Ts9hP7hlPvB9zRhl2OJWYCH\nHYoO9vELNrqrd3j2f3VQLv3jH4YX1miuMA/eIl7rYrJeLTjMaMmPnAp3HzMAO3Wz\n2ys1WZq4L8lum0lmGzwD5K8M2VIBLlwGFAD7f0Ch9QrnN/DeZuHc9kW6A4TNqX6k\nfu0QPnyLQcm9xzqoDL4965LU8jyZmQlrMb3Vl5BIh5fnR6fxcPiZU+OyejOYETVM\nB7Fy5qUKpTmX35pigTZ+5sdpqVOVH33yUVupbhDuWoobZ3IWwg4aLdQdBCHckssg\n8WxkOQ+3eHPkGizuM1C/S6kden4kCofpBSTXkHiD4/6zGsPk9gcXfqCNUlXJAgMB\nAAGjgaUwgaIwDgYDVR0PAQH/BAQDAgWgMB0GA1UdJQQWMBQGCCsGAQUFBwMCBggr\nBgEFBQcDATAOBgNVHQ4EBwQFAQIDBAYwHwYDVR0jBBgwFoAUN84XFyuzUH8cmXMw\n+5RSAsa6a1IwQAYDVR0RBDkwN4IHbGVhZjEwMYITY2xhYi1ldnBuMDEtbGVhZjEw\nMYIRbGVhZjEwMS5ldnBuMDEuaW+HBArIAAswDQYJKoZIhvcNAQELBQADggEBAINU\nk6G0w1xfG4z8S43blLYqWYj44R4wB9ksXHisTrQ3Xh3vgaMGjdbShForrFIT3BPR\nz7JQOT9aH7JjddvxwhiZUxzNSEjkDYspulFlmyV+X85eZMuKEGGz1pd8hkywvwCN\nXvWDvty1NkVdufskK/t/mkolorgqGzXGm9Dcmg+cZMyD2r87BWZc+Fn7tjKkKKX2\nO2NTrXg4MRv4wMemzDmhWJB8Qkp6XGhU6RY4EAB9ZBUq7xR/6EdvzBMxCzZpXwCZ\nqKkLf7HPgUD4S/+RNnZ9gj4IKJ8E7+Rb3YXpSMgU62ttnoORRxqelYaLz+2XooJj\nIT0VSFl6clwDwSNeabc=\n-----END CERTIFICATE-----\n",
           "authenticate-client": false
         }
       ]
@@ -3715,7 +3336,7 @@
           "community-entry": [
             {
               "name": "RO-Community",
-              "community": "$aes1$AWBC/esOQI///28=$PY5yoR5hcFcddvmWxoT/zA=="
+              "community": "$aes1$AWCTehXwhexDaG8=$+4nTaQnU3Spu4cQ28tRNHg=="
             }
           ]
         }
@@ -3729,39 +3350,6 @@
     },
     "srl_nokia-system-banner:banner": {
       "login-banner": "................................................................\n:                  Welcome to Nokia SR Linux!                  :\n:              Open Network OS for the NetOps era.             :\n:                                                              :\n:    This is a freely distributed official container image.    :\n:                      Use it - Share it                       :\n:                                                              :\n: Get started: https://learn.srlinux.dev                       :\n: Container:   https://go.srlinux.dev/container-image          :\n: Docs:        https://doc.srlinux.dev/24-10                   :\n: Rel. notes:  https://doc.srlinux.dev/rn24-10-6               :\n: YANG:        https://yang.srlinux.dev/v24.10.6               :\n: Discord:     https://go.srlinux.dev/discord                  :\n: Contact:     https://go.srlinux.dev/contact-sales            :\n................................................................\n"
-    },
-    "srl_nokia-system-network-instance:network-instance": {
-      "protocols": {
-        "evpn": {
-          "srl_nokia-system-network-instance-bgp-evpn-ethernet-segments:ethernet-segments": {
-            "bgp-instance": [
-              {
-                "id": 1,
-                "ethernet-segment": [
-                  {
-                    "name": "ES-1",
-                    "admin-state": "enable",
-                    "esi": "01:11:11:11:11:11:11:00:00:01",
-                    "multi-homing-mode": "all-active",
-                    "interface": [
-                      {
-                        "ethernet-interface": "lag1"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          }
-        },
-        "srl_nokia-system-network-instance-bgp-vpn:bgp-vpn": {
-          "bgp-instance": [
-            {
-              "id": 1
-            }
-          ]
-        }
-      }
     },
     "srl_nokia-lldp:lldp": {
       "admin-state": "enable"
@@ -4046,36 +3634,5 @@
         }
       ]
     }
-  },
-  "srl_nokia-routing-policy:routing-policy": {
-    "policy": [
-      {
-        "name": "all",
-        "default-action": {
-          "policy-result": "accept"
-        }
-      }
-    ]
-  },
-  "srl_nokia-tunnel-interfaces:tunnel-interface": [
-    {
-      "name": "vxlan1",
-      "vxlan-interface": [
-        {
-          "index": 10,
-          "type": "srl_nokia-interfaces:bridged",
-          "ingress": {
-            "vni": 5010
-          }
-        },
-        {
-          "index": 20,
-          "type": "srl_nokia-interfaces:bridged",
-          "ingress": {
-            "vni": 5020
-          }
-        }
-      ]
-    }
-  ]
+  }
 }

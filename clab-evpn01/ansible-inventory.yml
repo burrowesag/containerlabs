@@ -5,16 +5,24 @@ all:
     # module does not attempt using any global http proxy.
     ansible_httpapi_use_proxy: false
   children:
+    arista_ceos:
+      vars:
+        # ansible_connection: set ansible_connection variable if required
+        ansible_user: admin
+        ansible_password: admin
+      hosts:
+        clab-evpn01-ceos1:
+          ansible_host: 10.200.0.21
     linux:
       hosts:
         clab-evpn01-client1:
-          ansible_host: 10.200.0.21
-        clab-evpn01-client2:
           ansible_host: 10.200.0.22
-        clab-evpn01-client3:
+        clab-evpn01-client2:
           ansible_host: 10.200.0.23
-        clab-evpn01-client4:
+        clab-evpn01-client3:
           ansible_host: 10.200.0.24
+        clab-evpn01-client4:
+          ansible_host: 10.200.0.25
     nokia_srlinux:
       vars:
         ansible_network_os: nokia.srlinux.srlinux
@@ -24,6 +32,10 @@ all:
         ansible_user: admin
         ansible_password: NokiaSrl1!
       hosts:
+        clab-evpn01-borderleaf101:
+          ansible_host: 10.200.0.19
+        clab-evpn01-borderleaf102:
+          ansible_host: 10.200.0.20
         clab-evpn01-leaf101:
           ansible_host: 10.200.0.11
         clab-evpn01-leaf102:

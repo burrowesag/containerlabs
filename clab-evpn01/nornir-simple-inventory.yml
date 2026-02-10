@@ -1,24 +1,39 @@
 ---
+ceos1:
+    username: admin
+    password: admin
+    platform: arista_ceos
+    hostname: 10.200.0.21
 client1:
     username: 
     password: 
     platform: linux
-    hostname: 10.200.0.21
+    hostname: 10.200.0.22
 client2:
     username: 
     password: 
     platform: linux
-    hostname: 10.200.0.22
+    hostname: 10.200.0.23
 client3:
     username: 
     password: 
     platform: linux
-    hostname: 10.200.0.23
+    hostname: 10.200.0.24
 client4:
     username: 
     password: 
     platform: linux
-    hostname: 10.200.0.24
+    hostname: 10.200.0.25
+borderleaf101:
+    username: admin
+    password: NokiaSrl1!
+    platform: nokia_srlinux
+    hostname: 10.200.0.19
+borderleaf102:
+    username: admin
+    password: NokiaSrl1!
+    platform: nokia_srlinux
+    hostname: 10.200.0.20
 leaf101:
     username: admin
     password: NokiaSrl1!
