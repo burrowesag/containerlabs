@@ -1,0 +1,16 @@
+{
+ "users": {
+  "admin": {
+   "password": [
+    "$y$j9T$pNVjOgcNNGIWjBcdDfK/7.$Ir4uYxszxtqzVj5AGiZvdWJGs.bpLWBJvHON3YgqnC2"
+   ],
+   "failed_login_count": 0,
+   "locked_out": false,
+   "password_changed_after_first_login": false,
+   "password_update_time": "2026-02-10T18:06:09Z",
+   "last_successful_login_time": "2026-02-24T16:03:18Z"
+  }
+ },
+ "ntp_sync": false,
+ "password_change_after_first_login": false
+}

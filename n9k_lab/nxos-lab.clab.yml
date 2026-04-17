@@ -1,0 +1,8 @@
+name: nxos-lab
+
+topology:
+  nodes:
+    n9k-1:
+      kind: cisco_n9kv
+      image: vrnetlab/cisco_n9kv:10.4.7
+      image-pull-policy: never

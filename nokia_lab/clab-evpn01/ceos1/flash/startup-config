@@ -1,0 +1,62 @@
+! Startup-config last modified at Tue Feb 24 16:14:23 2026 by root
+! device: ceos1 (cEOSLab, EOS-4.34.4M-45127473.4344M (engineering build))
+!
+no aaa root
+!
+username admin privilege 15 role network-admin secret sha512 $6$./lR2KkKLKlfHJI/$yos5UmYwbqDRqPYgCzp4gjivBaYsBHiTmQBVe6AHqpAZthRaXrwrJVXkGZZWrX1Y8fCMd3cr9R5M.wFu2HhOC.
+!
+management api http-commands
+   no shutdown
+!
+no service interface inactive port-id allocation disabled
+!
+transceiver qsfp default-mode 4x10G
+!
+service routing protocols model multi-agent
+!
+hostname ceos1
+!
+spanning-tree mode mstp
+!
+system l1
+   unsupported speed action error
+   unsupported error-correction action error
+!
+management api gnmi
+   transport grpc default
+!
+management api netconf
+   transport ssh default
+!
+interface Ethernet1/1
+   no switchport
+   ip address 10.67.0.1/31
+!
+interface Ethernet2/1
+   no switchport
+   ip address 10.67.1.1/31
+!
+interface Loopback0
+   ip address 67.67.67.67/32
+!
+interface Management1
+   ip address 10.200.0.21/24
+!
+ip routing
+!
+ip route 0.0.0.0/0 10.200.0.1
+!
+router bgp 67000
+   router-id 67.67.67.67
+   neighbor 10.67.0.0 remote-as 60009
+   neighbor 10.67.1.0 remote-as 60010
+   network 67.67.67.67/32
+!
+router multicast
+   ipv4
+      software-forwarding kernel
+   !
+   ipv6
+      software-forwarding kernel
+!
+end

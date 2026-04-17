@@ -1,413 +1,0 @@
-
-c
->"
-	interface
-nameethernet-1/42
-transceiver	
-healthz21770744947089708570BÁÓ­ÌÌÿ´Î
-c
->"
-	interface
-nameethernet-1/40
-transceiver	
-healthz21770744947089352946BÁÓ­Ì¤¥ŸÎ
-c
->"
-	interface
-nameethernet-1/38
-transceiver	
-healthz21770744947089340155BÁÓ­Ì­ÁÎ
-c
->"
-	interface
-nameethernet-1/30
-transceiver	
-healthz21770744947088990698BÁÓ­Ìœ—‰Î
-c
->"
-	interface
-nameethernet-1/34
-transceiver	
-healthz21770744947089317988BÁÓ­Ì–”Î
-c
->"
-	interface
-nameethernet-1/29
-transceiver	
-healthz21770744947088987531BÁÓ­Ì½şˆÎ
-b
-=!
-	interface
-nameethernet-1/6
-transceiver	
-healthz21770744947086859915BÁÓ­Ì½‡Í
-c
->"
-	interface
-nameethernet-1/55
-transceiver	
-healthz21770744947090071110BÁÓ­ÌøËÎ
-c
->"
-	interface
-nameethernet-1/20
-transceiver	
-healthz21770744947088537450BÁÓ­ÌœÂíÍ
-c
->"
-	interface
-nameethernet-1/53
-transceiver	
-healthz21770744947090064485BÁÓ­Ì—ÜÊÎ
-c
->"
-	interface
-nameethernet-1/31
-transceiver	
-healthz21770744947088995740BÁÓ­ÌÎ¾‰Î
-c
->"
-	interface
-nameethernet-1/16
-transceiver	
-healthz21770744947088154201BÁÓ­Ì‹ÖÍ
-c
->"
-	interface
-nameethernet-1/54
-transceiver	
-healthz21770744947090067902BÁÓ­ÌğöÊÎ
-c
->"
-	interface
-nameethernet-1/12
-transceiver	
-healthz21770744947088139576BÁÓ­ÌêÕÍ
-U
-.
-
-platform
-linecard	
-slot1	
-healthz21770744947083208555BÁÓ­Ì¢¨Ë
-S
-.
-
-platform
-linecard	
-slot1	
-healthz21770745951487394588B‹Ú­ÌË’Õ™
-T
-.
-
-platform
-linecard	
-slot1	
-healthz21770745952411420986BŒÚ­ÌéŠ¸u
-c
->"
-	interface
-nameethernet-1/51
-transceiver	
-healthz21770744947090049902BÁÓ­Ì êÉÎ
-c
->"
-	interface
-nameethernet-1/25
-transceiver	
-healthz21770744947088570741BÁÓ­Ì§ÆïÍ
-b
-=!
-	interface
-nameethernet-1/7
-transceiver	
-healthz21770744947086863582BÁÓ­Ì­‡Í
-c
->"
-	interface
-nameethernet-1/48
-transceiver	
-healthz21770744947089746695BÁÓ­Ì¹©·Î
-Q
-,
-
-platform
-fan-tray
-id2	
-healthz21770744947083171180BÁÓ­Ìş¥Ë
-c
->"
-	interface
-nameethernet-1/47
-transceiver	
-healthz21770744947089743195BÁÓ­Ì·Î
-c
->"
-	interface
-nameethernet-1/41
-transceiver	
-healthz21770744947089356613BÁÓ­Ì÷ÁŸÎ
-c
->"
-	interface
-nameethernet-1/52
-transceiver	
-healthz21770744947090056819BÁÓ­Ì¥ ÊÎ
-c
->"
-	interface
-nameethernet-1/50
-transceiver	
-healthz21770744947090043985BÁÓ­Ìƒ¼ÉÎ
-c
->"
-	interface
-nameethernet-1/36
-transceiver	
-healthz21770744947089327738BÁÓ­Ì¬àÎ
-c
->"
-	interface
-nameethernet-1/44
-transceiver	
-healthz21770744947089730237BÁÓ­Ìï¨¶Î
-c
->"
-	interface
-nameethernet-1/39
-transceiver	
-healthz21770744947089343321BÁÓ­Ì‹ÚÎ
-c
->"
-	interface
-nameethernet-1/13
-transceiver	
-healthz21770744947088143118BÁÓ­ÌÀ¹ÕÍ
-c
->"
-	interface
-nameethernet-1/17
-transceiver	
-healthz21770744947088162535BÁÓ­Ì™ÑÖÍ
-c
->"
-	interface
-nameethernet-1/43
-transceiver	
-healthz21770744947089725820BÁÓ­Ì®†¶Î
-b
-=!
-	interface
-nameethernet-1/3
-transceiver	
-healthz21770744947086823540BÁÓ­Ì¦ô„Í
-c
->"
-	interface
-nameethernet-1/37
-transceiver	
-healthz21770744947089336572BÁÓ­Ì®¥Î
-I
-"
-
-platform	
-chassis	
-healthz21770744947078994740BÁÓ­Ìæ‰§É
-c
->"
-	interface
-nameethernet-1/56
-transceiver	
-healthz21770744947090092277BÁÓ­Ì§µÌÎ
-c
->"
-	interface
-nameethernet-1/49
-transceiver	
-healthz21770744947089752861BÁÓ­ÌÏÙ·Î
-c
->"
-	interface
-nameethernet-1/32
-transceiver	
-healthz21770744947088998990BÁÓ­Ì€Ø‰Î
-Q
-,
-
-platform
-fan-tray
-id4	
-healthz21770744947083182680BÁÓ­ÌŠØ¦Ë
-c
->"
-	interface
-nameethernet-1/33
-transceiver	
-healthz21770744947089002198BÁÓ­Ìˆñ‰Î
-c
->"
-	interface
-nameethernet-1/19
-transceiver	
-healthz21770744947088504242BÁÓ­Ìä¾ëÍ
-c
->"
-	interface
-nameethernet-1/45
-transceiver	
-healthz21770744947089733445BÁÓ­Ì÷Á¶Î
-U
-0
-
-platform
-power-supply
-id2	
-healthz21770744947083964261BÁÓ­Ì—²ÖË
-c
->"
-	interface
-nameethernet-1/10
-transceiver	
-healthz21770744947088123535BÁÓ­ÌÁ ÔÍ
-c
->"
-	interface
-nameethernet-1/14
-transceiver	
-healthz21770744947088146701BÁÓ­Ì¿ÕÕÍ
-b
-=!
-	interface
-nameethernet-1/8
-transceiver	
-healthz21770744947086867123BÁÓ­ÌåÈ‡Í
-b
-=!
-	interface
-nameethernet-1/4
-transceiver	
-healthz21770744947086827249BÁÓ­Ì£‘…Í
-Q
-,
-
-platform
-fan-tray
-id1	
-healthz21770744947082498808BÁÓ­ÌªùüÊ
-Q
-,
-
-platform
-fan-tray
-id3	
-healthz21770744947083178972BÁÓ­Ì»¦Ë
-c
->"
-	interface
-nameethernet-1/22
-transceiver	
-healthz21770744947088549950BÁÓ­Ìğ£îÍ
-T
--
-
-platform
-control	
-slotA	
-healthz21770744947081426396BÁÓ­Ì¿»Ê
-b
-=!
-	interface
-nameethernet-1/5
-transceiver	
-healthz21770744947086852457BÁÓ­Ì›Ö†Í
-b
-=!
-	interface
-nameethernet-1/2
-transceiver	
-healthz21770744947086813582BÁÓ­ÌÀ¦„Í
-c
->"
-	interface
-nameethernet-1/11
-transceiver	
-healthz21770744947088135576BÁÓ­ÌÊşÔÍ
-c
->"
-	interface
-nameethernet-1/26
-transceiver	
-healthz21770744947088944656BÁÓ­ÌÂ¯†Î
-U
-0
-
-platform
-power-supply
-id1	
-healthz21770744947083933261BÁÓ­Ìÿ¿ÔË
-c
->"
-	interface
-nameethernet-1/46
-transceiver	
-healthz21770744947089738278BÁÓ­ÌØç¶Î
-b
-=!
-	interface
-nameethernet-1/9
-transceiver	
-healthz21770744947086870623BÁÓ­Ì‘ä‡Í
-c
->"
-	interface
-nameethernet-1/27
-transceiver	
-healthz21770744947088975031BÁÓ­ÌéœˆÎ
-c
->"
-	interface
-nameethernet-1/18
-transceiver	
-healthz21770744947088497408BÁÓ­Ì²‰ëÍ
-c
->"
-	interface
-nameethernet-1/15
-transceiver	
-healthz21770744947088150243BÁÓ­Ì•ñÕÍ
-b
-=!
-	interface
-nameethernet-1/1
-transceiver	
-healthz21770744947084716091BÁÓ­Ìí£„Ì
-c
->"
-	interface
-nameethernet-1/23
-transceiver	
-healthz21770744947088555700BÁÓ­ÌæĞîÍ
-c
->"
-	interface
-nameethernet-1/35
-transceiver	
-healthz21770744947089324322BÁÓ­ÌÔÅÎ
-c
->"
-	interface
-nameethernet-1/24
-transceiver	
-healthz21770744947088562283BÁÓ­Ì„ïÍ
-c
->"
-	interface
-nameethernet-1/21
-transceiver	
-healthz21770744947088541116BÁÓ­ÌîŞíÍ
-c
->"
-	interface
-nameethernet-1/28
-transceiver	
-healthz21770744947088984073BÁÓ­Ì»ãˆÎ

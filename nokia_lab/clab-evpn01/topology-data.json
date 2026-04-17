@@ -1,0 +1,1140 @@
+{
+  "name": "evpn01",
+  "type": "clab",
+  "clab": {
+    "config": {
+      "prefix": "clab",
+      "mgmt": {
+        "network": "st",
+        "bridge": "br-40c8951132d9",
+        "ipv4-subnet": "10.200.0.0/24",
+        "ipv4-gw": "10.200.0.1",
+        "external-access": true
+      }
+    }
+  },
+  "ssh-pub-keys": ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIN5c3218Brwy3OUCbyQ7dxnNW1ZprkLz56Ubwz3p4KAv"],
+  "nodes": {
+    "borderleaf101": {
+      "index": "0",
+      "shortname": "borderleaf101",
+      "longname": "clab-evpn01-borderleaf101",
+      "fqdn": "borderleaf101.evpn01.io",
+      "group": "",
+      "labdir": "/Users/alex.burrowes/Dev/containerlabs/clab-evpn01/borderleaf101",
+      "kind": "nokia_srlinux",
+      "image": "ghcr.io/nokia/srlinux:24.10.6-209-arm64",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.200.0.19",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "1a:93:00:00:00:00",
+      "labels": {
+        "clab-git-branch": "main",
+        "clab-git-hash": "00de071",
+        "clab-mgmt-net-bridge": "br-40c8951132d9",
+        "clab-node-group": "",
+        "clab-node-kind": "nokia_srlinux",
+        "clab-node-lab-dir": "/Users/alex.burrowes/Dev/containerlabs/clab-evpn01/borderleaf101",
+        "clab-node-longname": "clab-evpn01-borderleaf101",
+        "clab-node-name": "borderleaf101",
+        "clab-node-type": "ixr-d2",
+        "clab-owner": "alex.burrowes",
+        "clab-topo-file": "/Users/alex.burrowes/Dev/containerlabs/evpn-lab.yml",
+        "containerlab": "evpn01"
+      },
+      "port-bindings": [
+      ]
+    },
+    "borderleaf102": {
+      "index": "1",
+      "shortname": "borderleaf102",
+      "longname": "clab-evpn01-borderleaf102",
+      "fqdn": "borderleaf102.evpn01.io",
+      "group": "",
+      "labdir": "/Users/alex.burrowes/Dev/containerlabs/clab-evpn01/borderleaf102",
+      "kind": "nokia_srlinux",
+      "image": "ghcr.io/nokia/srlinux:24.10.6-209-arm64",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.200.0.20",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "1a:82:01:00:00:00",
+      "labels": {
+        "clab-git-branch": "main",
+        "clab-git-hash": "00de071",
+        "clab-mgmt-net-bridge": "br-40c8951132d9",
+        "clab-node-group": "",
+        "clab-node-kind": "nokia_srlinux",
+        "clab-node-lab-dir": "/Users/alex.burrowes/Dev/containerlabs/clab-evpn01/borderleaf102",
+        "clab-node-longname": "clab-evpn01-borderleaf102",
+        "clab-node-name": "borderleaf102",
+        "clab-node-type": "ixr-d2",
+        "clab-owner": "alex.burrowes",
+        "clab-topo-file": "/Users/alex.burrowes/Dev/containerlabs/evpn-lab.yml",
+        "containerlab": "evpn01"
+      },
+      "port-bindings": [
+      ]
+    },
+    "ceos1": {
+      "index": "2",
+      "shortname": "ceos1",
+      "longname": "clab-evpn01-ceos1",
+      "fqdn": "ceos1.evpn01.io",
+      "group": "",
+      "labdir": "/Users/alex.burrowes/Dev/containerlabs/clab-evpn01/ceos1",
+      "kind": "arista_ceos",
+      "image": "ceos:4.34.4M",
+      "mgmt-net": "",
+      "mgmt-intf": "Management1",
+      "mgmt-ipv4-address": "10.200.0.21",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "00:1c:73:93:e2:f5",
+      "labels": {
+        "clab-git-branch": "main",
+        "clab-git-hash": "00de071",
+        "clab-mgmt-net-bridge": "br-40c8951132d9",
+        "clab-node-group": "",
+        "clab-node-kind": "arista_ceos",
+        "clab-node-lab-dir": "/Users/alex.burrowes/Dev/containerlabs/clab-evpn01/ceos1",
+        "clab-node-longname": "clab-evpn01-ceos1",
+        "clab-node-name": "ceos1",
+        "clab-node-type": "",
+        "clab-owner": "alex.burrowes",
+        "clab-topo-file": "/Users/alex.burrowes/Dev/containerlabs/evpn-lab.yml",
+        "containerlab": "evpn01"
+      },
+      "port-bindings": [
+      ]
+    },
+    "client1": {
+      "index": "3",
+      "shortname": "client1",
+      "longname": "clab-evpn01-client1",
+      "fqdn": "client1.evpn01.io",
+      "group": "",
+      "labdir": "/Users/alex.burrowes/Dev/containerlabs/clab-evpn01/client1",
+      "kind": "linux",
+      "image": "ghcr.io/srl-labs/network-multitool",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.200.0.22",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-git-branch": "main",
+        "clab-git-hash": "00de071",
+        "clab-mgmt-net-bridge": "br-40c8951132d9",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/Users/alex.burrowes/Dev/containerlabs/clab-evpn01/client1",
+        "clab-node-longname": "clab-evpn01-client1",
+        "clab-node-name": "client1",
+        "clab-node-type": "",
+        "clab-owner": "alex.burrowes",
+        "clab-topo-file": "/Users/alex.burrowes/Dev/containerlabs/evpn-lab.yml",
+        "containerlab": "evpn01"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 11443,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 1180,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 22,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 443,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 80,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 8080,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "client2": {
+      "index": "4",
+      "shortname": "client2",
+      "longname": "clab-evpn01-client2",
+      "fqdn": "client2.evpn01.io",
+      "group": "",
+      "labdir": "/Users/alex.burrowes/Dev/containerlabs/clab-evpn01/client2",
+      "kind": "linux",
+      "image": "ghcr.io/srl-labs/network-multitool",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.200.0.23",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-git-branch": "main",
+        "clab-git-hash": "00de071",
+        "clab-mgmt-net-bridge": "br-40c8951132d9",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/Users/alex.burrowes/Dev/containerlabs/clab-evpn01/client2",
+        "clab-node-longname": "clab-evpn01-client2",
+        "clab-node-name": "client2",
+        "clab-node-type": "",
+        "clab-owner": "alex.burrowes",
+        "clab-topo-file": "/Users/alex.burrowes/Dev/containerlabs/evpn-lab.yml",
+        "containerlab": "evpn01"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 11443,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 1180,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 22,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 443,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 80,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 8080,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "client3": {
+      "index": "5",
+      "shortname": "client3",
+      "longname": "clab-evpn01-client3",
+      "fqdn": "client3.evpn01.io",
+      "group": "",
+      "labdir": "/Users/alex.burrowes/Dev/containerlabs/clab-evpn01/client3",
+      "kind": "linux",
+      "image": "ghcr.io/srl-labs/network-multitool",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.200.0.24",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-git-branch": "main",
+        "clab-git-hash": "00de071",
+        "clab-mgmt-net-bridge": "br-40c8951132d9",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/Users/alex.burrowes/Dev/containerlabs/clab-evpn01/client3",
+        "clab-node-longname": "clab-evpn01-client3",
+        "clab-node-name": "client3",
+        "clab-node-type": "",
+        "clab-owner": "alex.burrowes",
+        "clab-topo-file": "/Users/alex.burrowes/Dev/containerlabs/evpn-lab.yml",
+        "containerlab": "evpn01"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 22,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 443,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 80,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 8080,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 11443,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 1180,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "client4": {
+      "index": "6",
+      "shortname": "client4",
+      "longname": "clab-evpn01-client4",
+      "fqdn": "client4.evpn01.io",
+      "group": "",
+      "labdir": "/Users/alex.burrowes/Dev/containerlabs/clab-evpn01/client4",
+      "kind": "linux",
+      "image": "ghcr.io/srl-labs/network-multitool",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.200.0.25",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-git-branch": "main",
+        "clab-git-hash": "00de071",
+        "clab-mgmt-net-bridge": "br-40c8951132d9",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/Users/alex.burrowes/Dev/containerlabs/clab-evpn01/client4",
+        "clab-node-longname": "clab-evpn01-client4",
+        "clab-node-name": "client4",
+        "clab-node-type": "",
+        "clab-owner": "alex.burrowes",
+        "clab-topo-file": "/Users/alex.burrowes/Dev/containerlabs/evpn-lab.yml",
+        "containerlab": "evpn01"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 11443,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 1180,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 22,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 443,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 80,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 8080,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "leaf101": {
+      "index": "7",
+      "shortname": "leaf101",
+      "longname": "clab-evpn01-leaf101",
+      "fqdn": "leaf101.evpn01.io",
+      "group": "",
+      "labdir": "/Users/alex.burrowes/Dev/containerlabs/clab-evpn01/leaf101",
+      "kind": "nokia_srlinux",
+      "image": "ghcr.io/nokia/srlinux:24.10.6-209-arm64",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.200.0.11",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "1a:14:07:00:00:00",
+      "labels": {
+        "clab-git-branch": "main",
+        "clab-git-hash": "00de071",
+        "clab-mgmt-net-bridge": "br-40c8951132d9",
+        "clab-node-group": "",
+        "clab-node-kind": "nokia_srlinux",
+        "clab-node-lab-dir": "/Users/alex.burrowes/Dev/containerlabs/clab-evpn01/leaf101",
+        "clab-node-longname": "clab-evpn01-leaf101",
+        "clab-node-name": "leaf101",
+        "clab-node-type": "ixr-d2",
+        "clab-owner": "alex.burrowes",
+        "clab-topo-file": "/Users/alex.burrowes/Dev/containerlabs/evpn-lab.yml",
+        "containerlab": "evpn01"
+      },
+      "port-bindings": [
+      ]
+    },
+    "leaf102": {
+      "index": "8",
+      "shortname": "leaf102",
+      "longname": "clab-evpn01-leaf102",
+      "fqdn": "leaf102.evpn01.io",
+      "group": "",
+      "labdir": "/Users/alex.burrowes/Dev/containerlabs/clab-evpn01/leaf102",
+      "kind": "nokia_srlinux",
+      "image": "ghcr.io/nokia/srlinux:24.10.6-209-arm64",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.200.0.12",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "1a:67:08:00:00:00",
+      "labels": {
+        "clab-git-branch": "main",
+        "clab-git-hash": "00de071",
+        "clab-mgmt-net-bridge": "br-40c8951132d9",
+        "clab-node-group": "",
+        "clab-node-kind": "nokia_srlinux",
+        "clab-node-lab-dir": "/Users/alex.burrowes/Dev/containerlabs/clab-evpn01/leaf102",
+        "clab-node-longname": "clab-evpn01-leaf102",
+        "clab-node-name": "leaf102",
+        "clab-node-type": "ixr-d2",
+        "clab-owner": "alex.burrowes",
+        "clab-topo-file": "/Users/alex.burrowes/Dev/containerlabs/evpn-lab.yml",
+        "containerlab": "evpn01"
+      },
+      "port-bindings": [
+      ]
+    },
+    "leaf201": {
+      "index": "9",
+      "shortname": "leaf201",
+      "longname": "clab-evpn01-leaf201",
+      "fqdn": "leaf201.evpn01.io",
+      "group": "",
+      "labdir": "/Users/alex.burrowes/Dev/containerlabs/clab-evpn01/leaf201",
+      "kind": "nokia_srlinux",
+      "image": "ghcr.io/nokia/srlinux:24.10.6-209-arm64",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.200.0.13",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "1a:bd:09:00:00:00",
+      "labels": {
+        "clab-git-branch": "main",
+        "clab-git-hash": "00de071",
+        "clab-mgmt-net-bridge": "br-40c8951132d9",
+        "clab-node-group": "",
+        "clab-node-kind": "nokia_srlinux",
+        "clab-node-lab-dir": "/Users/alex.burrowes/Dev/containerlabs/clab-evpn01/leaf201",
+        "clab-node-longname": "clab-evpn01-leaf201",
+        "clab-node-name": "leaf201",
+        "clab-node-type": "ixr-d2",
+        "clab-owner": "alex.burrowes",
+        "clab-topo-file": "/Users/alex.burrowes/Dev/containerlabs/evpn-lab.yml",
+        "containerlab": "evpn01"
+      },
+      "port-bindings": [
+      ]
+    },
+    "leaf202": {
+      "index": "10",
+      "shortname": "leaf202",
+      "longname": "clab-evpn01-leaf202",
+      "fqdn": "leaf202.evpn01.io",
+      "group": "",
+      "labdir": "/Users/alex.burrowes/Dev/containerlabs/clab-evpn01/leaf202",
+      "kind": "nokia_srlinux",
+      "image": "ghcr.io/nokia/srlinux:24.10.6-209-arm64",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.200.0.14",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "1a:7d:0a:00:00:00",
+      "labels": {
+        "clab-git-branch": "main",
+        "clab-git-hash": "00de071",
+        "clab-mgmt-net-bridge": "br-40c8951132d9",
+        "clab-node-group": "",
+        "clab-node-kind": "nokia_srlinux",
+        "clab-node-lab-dir": "/Users/alex.burrowes/Dev/containerlabs/clab-evpn01/leaf202",
+        "clab-node-longname": "clab-evpn01-leaf202",
+        "clab-node-name": "leaf202",
+        "clab-node-type": "ixr-d2",
+        "clab-owner": "alex.burrowes",
+        "clab-topo-file": "/Users/alex.burrowes/Dev/containerlabs/evpn-lab.yml",
+        "containerlab": "evpn01"
+      },
+      "port-bindings": [
+      ]
+    },
+    "spine101": {
+      "index": "11",
+      "shortname": "spine101",
+      "longname": "clab-evpn01-spine101",
+      "fqdn": "spine101.evpn01.io",
+      "group": "",
+      "labdir": "/Users/alex.burrowes/Dev/containerlabs/clab-evpn01/spine101",
+      "kind": "nokia_srlinux",
+      "image": "ghcr.io/nokia/srlinux:24.10.6-209-arm64",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.200.0.15",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "1a:a3:0b:00:00:00",
+      "labels": {
+        "clab-git-branch": "main",
+        "clab-git-hash": "00de071",
+        "clab-mgmt-net-bridge": "br-40c8951132d9",
+        "clab-node-group": "",
+        "clab-node-kind": "nokia_srlinux",
+        "clab-node-lab-dir": "/Users/alex.burrowes/Dev/containerlabs/clab-evpn01/spine101",
+        "clab-node-longname": "clab-evpn01-spine101",
+        "clab-node-name": "spine101",
+        "clab-node-type": "ixr-d3",
+        "clab-owner": "alex.burrowes",
+        "clab-topo-file": "/Users/alex.burrowes/Dev/containerlabs/evpn-lab.yml",
+        "containerlab": "evpn01"
+      },
+      "port-bindings": [
+      ]
+    },
+    "spine102": {
+      "index": "12",
+      "shortname": "spine102",
+      "longname": "clab-evpn01-spine102",
+      "fqdn": "spine102.evpn01.io",
+      "group": "",
+      "labdir": "/Users/alex.burrowes/Dev/containerlabs/clab-evpn01/spine102",
+      "kind": "nokia_srlinux",
+      "image": "ghcr.io/nokia/srlinux:24.10.6-209-arm64",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.200.0.16",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "1a:c2:0c:00:00:00",
+      "labels": {
+        "clab-git-branch": "main",
+        "clab-git-hash": "00de071",
+        "clab-mgmt-net-bridge": "br-40c8951132d9",
+        "clab-node-group": "",
+        "clab-node-kind": "nokia_srlinux",
+        "clab-node-lab-dir": "/Users/alex.burrowes/Dev/containerlabs/clab-evpn01/spine102",
+        "clab-node-longname": "clab-evpn01-spine102",
+        "clab-node-name": "spine102",
+        "clab-node-type": "ixr-d3",
+        "clab-owner": "alex.burrowes",
+        "clab-topo-file": "/Users/alex.burrowes/Dev/containerlabs/evpn-lab.yml",
+        "containerlab": "evpn01"
+      },
+      "port-bindings": [
+      ]
+    },
+    "spine201": {
+      "index": "13",
+      "shortname": "spine201",
+      "longname": "clab-evpn01-spine201",
+      "fqdn": "spine201.evpn01.io",
+      "group": "",
+      "labdir": "/Users/alex.burrowes/Dev/containerlabs/clab-evpn01/spine201",
+      "kind": "nokia_srlinux",
+      "image": "ghcr.io/nokia/srlinux:24.10.6-209-arm64",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.200.0.17",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "1a:90:0d:00:00:00",
+      "labels": {
+        "clab-git-branch": "main",
+        "clab-git-hash": "00de071",
+        "clab-mgmt-net-bridge": "br-40c8951132d9",
+        "clab-node-group": "",
+        "clab-node-kind": "nokia_srlinux",
+        "clab-node-lab-dir": "/Users/alex.burrowes/Dev/containerlabs/clab-evpn01/spine201",
+        "clab-node-longname": "clab-evpn01-spine201",
+        "clab-node-name": "spine201",
+        "clab-node-type": "ixr-d3",
+        "clab-owner": "alex.burrowes",
+        "clab-topo-file": "/Users/alex.burrowes/Dev/containerlabs/evpn-lab.yml",
+        "containerlab": "evpn01"
+      },
+      "port-bindings": [
+      ]
+    },
+    "spine202": {
+      "index": "14",
+      "shortname": "spine202",
+      "longname": "clab-evpn01-spine202",
+      "fqdn": "spine202.evpn01.io",
+      "group": "",
+      "labdir": "/Users/alex.burrowes/Dev/containerlabs/clab-evpn01/spine202",
+      "kind": "nokia_srlinux",
+      "image": "ghcr.io/nokia/srlinux:24.10.6-209-arm64",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.200.0.18",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "1a:21:0e:00:00:00",
+      "labels": {
+        "clab-git-branch": "main",
+        "clab-git-hash": "00de071",
+        "clab-mgmt-net-bridge": "br-40c8951132d9",
+        "clab-node-group": "",
+        "clab-node-kind": "nokia_srlinux",
+        "clab-node-lab-dir": "/Users/alex.burrowes/Dev/containerlabs/clab-evpn01/spine202",
+        "clab-node-longname": "clab-evpn01-spine202",
+        "clab-node-name": "spine202",
+        "clab-node-type": "ixr-d3",
+        "clab-owner": "alex.burrowes",
+        "clab-topo-file": "/Users/alex.burrowes/Dev/containerlabs/evpn-lab.yml",
+        "containerlab": "evpn01"
+      },
+      "port-bindings": [
+      ]
+    }
+  },
+  "links": [
+    {
+      "endpoints": {
+        "a": {
+          "node": "spine101",
+          "interface": "e1-33",
+          "mac": "aa:c1:ab:2a:93:76",
+          "peer": "z"
+        },
+        "z": {
+          "node": "spine201",
+          "interface": "e1-33",
+          "mac": "aa:c1:ab:95:fb:14",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "spine101",
+          "interface": "e1-34",
+          "mac": "aa:c1:ab:fb:98:d7",
+          "peer": "z"
+        },
+        "z": {
+          "node": "spine202",
+          "interface": "e1-34",
+          "mac": "aa:c1:ab:20:3c:57",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "spine102",
+          "interface": "e1-33",
+          "mac": "aa:c1:ab:24:77:b0",
+          "peer": "z"
+        },
+        "z": {
+          "node": "spine202",
+          "interface": "e1-33",
+          "mac": "aa:c1:ab:5e:60:1c",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "spine102",
+          "interface": "e1-34",
+          "mac": "aa:c1:ab:9c:d2:e3",
+          "peer": "z"
+        },
+        "z": {
+          "node": "spine201",
+          "interface": "e1-34",
+          "mac": "aa:c1:ab:95:ae:9e",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "leaf101",
+          "interface": "e1-48",
+          "mac": "aa:c1:ab:f5:a1:42",
+          "peer": "z"
+        },
+        "z": {
+          "node": "spine101",
+          "interface": "e1-1",
+          "mac": "aa:c1:ab:2e:bd:6b",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "leaf101",
+          "interface": "e1-49",
+          "mac": "aa:c1:ab:e4:d3:74",
+          "peer": "z"
+        },
+        "z": {
+          "node": "spine102",
+          "interface": "e1-1",
+          "mac": "aa:c1:ab:0d:47:24",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "leaf102",
+          "interface": "e1-48",
+          "mac": "aa:c1:ab:ff:9a:25",
+          "peer": "z"
+        },
+        "z": {
+          "node": "spine101",
+          "interface": "e1-2",
+          "mac": "aa:c1:ab:0b:d9:33",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "leaf102",
+          "interface": "e1-49",
+          "mac": "aa:c1:ab:8f:81:78",
+          "peer": "z"
+        },
+        "z": {
+          "node": "spine102",
+          "interface": "e1-2",
+          "mac": "aa:c1:ab:8e:e2:77",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "leaf201",
+          "interface": "e1-48",
+          "mac": "aa:c1:ab:f9:6c:3f",
+          "peer": "z"
+        },
+        "z": {
+          "node": "spine201",
+          "interface": "e1-1",
+          "mac": "aa:c1:ab:da:6f:d7",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "leaf201",
+          "interface": "e1-49",
+          "mac": "aa:c1:ab:26:34:34",
+          "peer": "z"
+        },
+        "z": {
+          "node": "spine202",
+          "interface": "e1-1",
+          "mac": "aa:c1:ab:10:ed:8d",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "leaf202",
+          "interface": "e1-48",
+          "mac": "aa:c1:ab:60:c6:25",
+          "peer": "z"
+        },
+        "z": {
+          "node": "spine201",
+          "interface": "e1-2",
+          "mac": "aa:c1:ab:2e:15:5f",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "leaf202",
+          "interface": "e1-49",
+          "mac": "aa:c1:ab:4c:2a:66",
+          "peer": "z"
+        },
+        "z": {
+          "node": "spine202",
+          "interface": "e1-2",
+          "mac": "aa:c1:ab:e4:52:aa",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "borderleaf101",
+          "interface": "e1-48",
+          "mac": "aa:c1:ab:f4:cf:3e",
+          "peer": "z"
+        },
+        "z": {
+          "node": "spine201",
+          "interface": "e1-3",
+          "mac": "aa:c1:ab:56:6c:8f",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "borderleaf101",
+          "interface": "e1-49",
+          "mac": "aa:c1:ab:5d:2f:d0",
+          "peer": "z"
+        },
+        "z": {
+          "node": "spine202",
+          "interface": "e1-3",
+          "mac": "aa:c1:ab:8b:f0:c6",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "borderleaf102",
+          "interface": "e1-48",
+          "mac": "aa:c1:ab:fd:bf:a6",
+          "peer": "z"
+        },
+        "z": {
+          "node": "spine201",
+          "interface": "e1-4",
+          "mac": "aa:c1:ab:ae:4a:49",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "borderleaf102",
+          "interface": "e1-49",
+          "mac": "aa:c1:ab:c3:4a:03",
+          "peer": "z"
+        },
+        "z": {
+          "node": "spine202",
+          "interface": "e1-4",
+          "mac": "aa:c1:ab:8e:49:6a",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "leaf101",
+          "interface": "e1-46",
+          "mac": "aa:c1:ab:2b:d3:69",
+          "peer": "z"
+        },
+        "z": {
+          "node": "leaf102",
+          "interface": "e1-46",
+          "mac": "aa:c1:ab:15:66:f3",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "leaf101",
+          "interface": "e1-47",
+          "mac": "aa:c1:ab:69:e1:7a",
+          "peer": "z"
+        },
+        "z": {
+          "node": "leaf102",
+          "interface": "e1-47",
+          "mac": "aa:c1:ab:d2:ab:5c",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "leaf201",
+          "interface": "e1-46",
+          "mac": "aa:c1:ab:34:dd:48",
+          "peer": "z"
+        },
+        "z": {
+          "node": "leaf202",
+          "interface": "e1-46",
+          "mac": "aa:c1:ab:dd:50:fb",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "leaf201",
+          "interface": "e1-47",
+          "mac": "aa:c1:ab:1e:fd:af",
+          "peer": "z"
+        },
+        "z": {
+          "node": "leaf202",
+          "interface": "e1-47",
+          "mac": "aa:c1:ab:df:81:7c",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "ceos1",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:1d:f8:f3",
+          "peer": "z"
+        },
+        "z": {
+          "node": "borderleaf101",
+          "interface": "e1-1",
+          "mac": "aa:c1:ab:44:b1:64",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "ceos1",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:5a:f7:74",
+          "peer": "z"
+        },
+        "z": {
+          "node": "borderleaf102",
+          "interface": "e1-1",
+          "mac": "aa:c1:ab:52:9b:9e",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "client1",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:7a:0b:bb",
+          "peer": "z"
+        },
+        "z": {
+          "node": "leaf101",
+          "interface": "e1-1",
+          "mac": "aa:c1:ab:4b:25:a0",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "client1",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:84:f9:e5",
+          "peer": "z"
+        },
+        "z": {
+          "node": "leaf102",
+          "interface": "e1-1",
+          "mac": "aa:c1:ab:c0:aa:b7",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "client2",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:37:99:02",
+          "peer": "z"
+        },
+        "z": {
+          "node": "leaf101",
+          "interface": "e1-2",
+          "mac": "aa:c1:ab:79:60:9f",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "client2",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:f1:24:8e",
+          "peer": "z"
+        },
+        "z": {
+          "node": "leaf102",
+          "interface": "e1-2",
+          "mac": "aa:c1:ab:c2:61:4d",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "client3",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:0d:f7:9b",
+          "peer": "z"
+        },
+        "z": {
+          "node": "leaf201",
+          "interface": "e1-1",
+          "mac": "aa:c1:ab:dd:ac:f8",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "client3",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:69:e5:7b",
+          "peer": "z"
+        },
+        "z": {
+          "node": "leaf202",
+          "interface": "e1-1",
+          "mac": "aa:c1:ab:d3:89:dd",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "client4",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:25:87:5d",
+          "peer": "z"
+        },
+        "z": {
+          "node": "leaf201",
+          "interface": "e1-2",
+          "mac": "aa:c1:ab:04:2d:d8",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "client4",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:a2:71:ab",
+          "peer": "z"
+        },
+        "z": {
+          "node": "leaf202",
+          "interface": "e1-2",
+          "mac": "aa:c1:ab:96:19:f9",
+          "peer": "a"
+        }
+      }
+    }
+  ]
+}
