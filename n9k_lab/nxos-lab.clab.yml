@@ -1,8 +1,151 @@
-name: nxos-lab
+name: nexus9k-lab
+
+mgmt:
+  network: mgmt
+  ipv4-subnet: 172.20.20.0/24
 
 topology:
+  kinds:
+    cisco_n9kv:
+      image: vrnetlab/cisco_n9kv:10.4.7.M
+      env:
+        VCPU: 2
+        RAM: 8192
+    linux:
+      image: ghcr.io/srl-labs/network-multitool
+
   nodes:
-    n9k-1:
+    # LEAVES
+    nxos-leaf101:
       kind: cisco_n9kv
-      image: vrnetlab/cisco_n9kv:10.4.7
-      image-pull-policy: never
+      startup-config: configs/leaf101.cfg
+      mgmt-ipv4: 172.20.20.101
+    nxos-leaf102:
+      kind: cisco_n9kv
+      startup-config: configs/leaf102.cfg
+      mgmt-ipv4: 172.20.20.102
+    nxos-leaf103:
+      kind: cisco_n9kv
+      startup-config: configs/leaf103.cfg
+      mgmt-ipv4: 172.20.20.103
+    # SPINES
+    nxos-spine101:
+      kind: cisco_n9kv
+      startup-config: configs/spine101.cfg
+      mgmt-ipv4: 172.20.20.11
+    nxos-spine102:
+      kind: cisco_n9kv
+      startup-config: configs/spine102.cfg
+      mgmt-ipv4: 172.20.20.12
+    # CLIENTS
+    client1:
+      kind: linux
+      mgmt-ipv4: 172.20.20.201
+      exec:
+        - ip link add bond0 type bond mode 802.3ad
+        - ip link set address 00:c1:ab:00:00:11 dev bond0
+        - ip addr add 192.168.10.11/24 dev bond0
+        - ip link set eth1 down
+        - ip link set eth2 down
+        - ip link set eth1 master bond0
+        - ip link set eth2 master bond0
+        - ip link set eth1 up
+        - ip link set eth2 up
+        - ip link set bond0 up
+        - ip route del default
+        - ip route add default via 192.168.10.1 dev bond0
+    client2:
+      kind: linux
+      mgmt-ipv4: 172.20.20.202
+      exec:
+        - ip link add bond0 type bond mode 802.3ad
+        - ip link set address 00:c1:ab:00:00:22 dev bond0
+        - ip addr add 192.168.20.11/24 dev bond0
+        - ip link set eth1 down
+        - ip link set eth2 down
+        - ip link set eth1 master bond0
+        - ip link set eth2 master bond0
+        - ip link set eth1 up
+        - ip link set eth2 up
+        - ip link set bond0 up
+        - ip route del default
+        - ip route add default via 192.168.20.1 dev bond0
+    client3:
+      kind: linux
+      mgmt-ipv4: 172.20.20.203
+      exec:
+        - ip link add bond0 type bond mode 802.3ad
+        - ip link set address 00:c1:ab:00:00:33 dev bond0
+        - ip addr add 192.168.10.12/24 dev bond0
+        - ip link set eth1 down
+        - ip link set eth2 down
+        - ip link set eth1 master bond0
+        - ip link set eth2 master bond0
+        - ip link set eth1 up
+        - ip link set eth2 up
+        - ip link set bond0 up
+        - ip route del default
+        - ip route add default via 192.168.10.1 dev bond0
+    client4:
+      kind: linux
+      mgmt-ipv4: 172.20.20.204
+      exec:
+        - ip link add bond0 type bond mode 802.3ad
+        - ip link set address 00:c1:ab:00:00:44 dev bond0
+        - ip addr add 192.168.20.12/24 dev bond0
+        - ip link set eth1 down
+        - ip link set eth2 down
+        - ip link set eth1 master bond0
+        - ip link set eth2 master bond0
+        - ip link set eth1 up
+        - ip link set eth2 up
+        - ip link set bond0 up
+        - ip route del default
+        - ip route add default via 192.168.20.1 dev bond0
+    client5:
+      kind: linux
+      mgmt-ipv4: 172.20.20.205
+      exec:
+        - ip link add bond0 type bond mode 802.3ad
+        - ip link set address 00:c1:ab:00:00:55 dev bond0
+        - ip addr add 172.16.30.11/24 dev bond0
+        - ip link set eth1 down
+        - ip link set eth2 down
+        - ip link set eth1 master bond0
+        - ip link set eth2 master bond0
+        - ip link set eth1 up
+        - ip link set eth2 up
+        - ip link set bond0 up
+        - ip route del default
+        - ip route add default via 172.16.30.1 dev bond0
+
+  links:
+    # Client1
+    - endpoints: ["nxos-leaf101:eth1", "client1:eth1"]
+    - endpoints: ["nxos-leaf101:eth2", "client1:eth2"]
+    # Client2
+    - endpoints: ["nxos-leaf101:eth3", "client2:eth1"]
+    - endpoints: ["nxos-leaf101:eth4", "client2:eth2"]
+    # Client3
+    - endpoints: ["nxos-leaf102:eth1", "client3:eth1"]
+    - endpoints: ["nxos-leaf102:eth2", "client3:eth2"]
+    # Client4
+    - endpoints: ["nxos-leaf102:eth3", "client4:eth1"]
+    - endpoints: ["nxos-leaf102:eth4", "client4:eth2"]
+    # Client5
+    - endpoints: ["nxos-leaf103:eth1", "client5:eth1"]
+    - endpoints: ["nxos-leaf103:eth2", "client5:eth2"]
+    # leaf101
+    - endpoints: ["nxos-leaf101:eth63", "nxos-spine101:eth1"]
+    - endpoints: ["nxos-leaf101:eth64", "nxos-spine102:eth1"]
+    # leaf102
+    - endpoints: ["nxos-leaf102:eth63", "nxos-spine101:eth2"]
+    - endpoints: ["nxos-leaf102:eth64", "nxos-spine102:eth2"]
+    # leaf103
+    - endpoints: ["nxos-leaf103:eth63", "nxos-spine101:eth3"]
+    - endpoints: ["nxos-leaf103:eth64", "nxos-spine102:eth3"]
+    # leaf101 <-> leaf102
+    - endpoints: ["nxos-leaf101:eth60", "nxos-leaf102:eth60"]
+    - endpoints: ["nxos-leaf101:eth61", "nxos-leaf102:eth61"]
+    - endpoints: ["nxos-leaf101:eth62", "nxos-leaf102:eth62"]
+  

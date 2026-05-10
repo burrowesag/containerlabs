@@ -1,6 +1,0 @@
----
-n9k-1:
-    username: admin
-    password: admin
-    platform: cisco_n9kv
-    hostname: 172.20.20.2
