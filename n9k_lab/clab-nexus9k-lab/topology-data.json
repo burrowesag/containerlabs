@@ -1,0 +1,815 @@
+{
+  "name": "nexus9k-lab",
+  "type": "clab",
+  "clab": {
+    "config": {
+      "prefix": "clab",
+      "mgmt": {
+        "network": "mgmt",
+        "bridge": "br-f8e4e72a0e7e",
+        "ipv4-subnet": "172.20.20.0/24",
+        "ipv4-gw": "172.20.20.1",
+        "external-access": true
+      }
+    }
+  },
+  "ssh-pub-keys": ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILPoqgFhI6Wxk1+JBXVpFjZLTKkuGJEAN4mPl9vdnbYN"],
+  "nodes": {
+    "client1": {
+      "index": "0",
+      "shortname": "client1",
+      "longname": "clab-nexus9k-lab-client1",
+      "fqdn": "client1.nexus9k-lab.io",
+      "group": "",
+      "labdir": "/home/alex/containerlabs/n9k_lab/clab-nexus9k-lab/client1",
+      "kind": "linux",
+      "image": "ghcr.io/srl-labs/network-multitool",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.201",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-f8e4e72a0e7e",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/alex/containerlabs/n9k_lab/clab-nexus9k-lab/client1",
+        "clab-node-longname": "clab-nexus9k-lab-client1",
+        "clab-node-name": "client1",
+        "clab-node-type": "",
+        "clab-owner": "alex",
+        "clab-topo-file": "/home/alex/containerlabs/n9k_lab/nxos-lab.clab.yml",
+        "containerlab": "nexus9k-lab"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 1180,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 22,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 443,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 80,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 8080,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 11443,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "client2": {
+      "index": "1",
+      "shortname": "client2",
+      "longname": "clab-nexus9k-lab-client2",
+      "fqdn": "client2.nexus9k-lab.io",
+      "group": "",
+      "labdir": "/home/alex/containerlabs/n9k_lab/clab-nexus9k-lab/client2",
+      "kind": "linux",
+      "image": "ghcr.io/srl-labs/network-multitool",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.202",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-f8e4e72a0e7e",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/alex/containerlabs/n9k_lab/clab-nexus9k-lab/client2",
+        "clab-node-longname": "clab-nexus9k-lab-client2",
+        "clab-node-name": "client2",
+        "clab-node-type": "",
+        "clab-owner": "alex",
+        "clab-topo-file": "/home/alex/containerlabs/n9k_lab/nxos-lab.clab.yml",
+        "containerlab": "nexus9k-lab"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 11443,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 1180,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 22,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 443,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 80,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 8080,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "client3": {
+      "index": "2",
+      "shortname": "client3",
+      "longname": "clab-nexus9k-lab-client3",
+      "fqdn": "client3.nexus9k-lab.io",
+      "group": "",
+      "labdir": "/home/alex/containerlabs/n9k_lab/clab-nexus9k-lab/client3",
+      "kind": "linux",
+      "image": "ghcr.io/srl-labs/network-multitool",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.203",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-f8e4e72a0e7e",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/alex/containerlabs/n9k_lab/clab-nexus9k-lab/client3",
+        "clab-node-longname": "clab-nexus9k-lab-client3",
+        "clab-node-name": "client3",
+        "clab-node-type": "",
+        "clab-owner": "alex",
+        "clab-topo-file": "/home/alex/containerlabs/n9k_lab/nxos-lab.clab.yml",
+        "containerlab": "nexus9k-lab"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 11443,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 1180,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 22,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 443,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 80,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 8080,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "client4": {
+      "index": "3",
+      "shortname": "client4",
+      "longname": "clab-nexus9k-lab-client4",
+      "fqdn": "client4.nexus9k-lab.io",
+      "group": "",
+      "labdir": "/home/alex/containerlabs/n9k_lab/clab-nexus9k-lab/client4",
+      "kind": "linux",
+      "image": "ghcr.io/srl-labs/network-multitool",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.204",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-f8e4e72a0e7e",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/alex/containerlabs/n9k_lab/clab-nexus9k-lab/client4",
+        "clab-node-longname": "clab-nexus9k-lab-client4",
+        "clab-node-name": "client4",
+        "clab-node-type": "",
+        "clab-owner": "alex",
+        "clab-topo-file": "/home/alex/containerlabs/n9k_lab/nxos-lab.clab.yml",
+        "containerlab": "nexus9k-lab"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 1180,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 22,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 443,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 80,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 8080,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 11443,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "client5": {
+      "index": "4",
+      "shortname": "client5",
+      "longname": "clab-nexus9k-lab-client5",
+      "fqdn": "client5.nexus9k-lab.io",
+      "group": "",
+      "labdir": "/home/alex/containerlabs/n9k_lab/clab-nexus9k-lab/client5",
+      "kind": "linux",
+      "image": "ghcr.io/srl-labs/network-multitool",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.205",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-f8e4e72a0e7e",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/alex/containerlabs/n9k_lab/clab-nexus9k-lab/client5",
+        "clab-node-longname": "clab-nexus9k-lab-client5",
+        "clab-node-name": "client5",
+        "clab-node-type": "",
+        "clab-owner": "alex",
+        "clab-topo-file": "/home/alex/containerlabs/n9k_lab/nxos-lab.clab.yml",
+        "containerlab": "nexus9k-lab"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 80,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 8080,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 11443,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 1180,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 22,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 443,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "nxos-leaf101": {
+      "index": "5",
+      "shortname": "nxos-leaf101",
+      "longname": "clab-nexus9k-lab-nxos-leaf101",
+      "fqdn": "nxos-leaf101.nexus9k-lab.io",
+      "group": "",
+      "labdir": "/home/alex/containerlabs/n9k_lab/clab-nexus9k-lab/nxos-leaf101",
+      "kind": "cisco_n9kv",
+      "image": "vrnetlab/cisco_n9kv:10.4.7.M",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.101",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-f8e4e72a0e7e",
+        "clab-node-group": "",
+        "clab-node-kind": "cisco_n9kv",
+        "clab-node-lab-dir": "/home/alex/containerlabs/n9k_lab/clab-nexus9k-lab/nxos-leaf101",
+        "clab-node-longname": "clab-nexus9k-lab-nxos-leaf101",
+        "clab-node-name": "nxos-leaf101",
+        "clab-node-type": "",
+        "clab-owner": "alex",
+        "clab-topo-file": "/home/alex/containerlabs/n9k_lab/nxos-lab.clab.yml",
+        "containerlab": "nexus9k-lab"
+      },
+      "port-bindings": [
+      ]
+    },
+    "nxos-leaf102": {
+      "index": "6",
+      "shortname": "nxos-leaf102",
+      "longname": "clab-nexus9k-lab-nxos-leaf102",
+      "fqdn": "nxos-leaf102.nexus9k-lab.io",
+      "group": "",
+      "labdir": "/home/alex/containerlabs/n9k_lab/clab-nexus9k-lab/nxos-leaf102",
+      "kind": "cisco_n9kv",
+      "image": "vrnetlab/cisco_n9kv:10.4.7.M",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.102",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-f8e4e72a0e7e",
+        "clab-node-group": "",
+        "clab-node-kind": "cisco_n9kv",
+        "clab-node-lab-dir": "/home/alex/containerlabs/n9k_lab/clab-nexus9k-lab/nxos-leaf102",
+        "clab-node-longname": "clab-nexus9k-lab-nxos-leaf102",
+        "clab-node-name": "nxos-leaf102",
+        "clab-node-type": "",
+        "clab-owner": "alex",
+        "clab-topo-file": "/home/alex/containerlabs/n9k_lab/nxos-lab.clab.yml",
+        "containerlab": "nexus9k-lab"
+      },
+      "port-bindings": [
+      ]
+    },
+    "nxos-leaf103": {
+      "index": "7",
+      "shortname": "nxos-leaf103",
+      "longname": "clab-nexus9k-lab-nxos-leaf103",
+      "fqdn": "nxos-leaf103.nexus9k-lab.io",
+      "group": "",
+      "labdir": "/home/alex/containerlabs/n9k_lab/clab-nexus9k-lab/nxos-leaf103",
+      "kind": "cisco_n9kv",
+      "image": "vrnetlab/cisco_n9kv:10.4.7.M",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.103",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-f8e4e72a0e7e",
+        "clab-node-group": "",
+        "clab-node-kind": "cisco_n9kv",
+        "clab-node-lab-dir": "/home/alex/containerlabs/n9k_lab/clab-nexus9k-lab/nxos-leaf103",
+        "clab-node-longname": "clab-nexus9k-lab-nxos-leaf103",
+        "clab-node-name": "nxos-leaf103",
+        "clab-node-type": "",
+        "clab-owner": "alex",
+        "clab-topo-file": "/home/alex/containerlabs/n9k_lab/nxos-lab.clab.yml",
+        "containerlab": "nexus9k-lab"
+      },
+      "port-bindings": [
+      ]
+    },
+    "nxos-spine101": {
+      "index": "8",
+      "shortname": "nxos-spine101",
+      "longname": "clab-nexus9k-lab-nxos-spine101",
+      "fqdn": "nxos-spine101.nexus9k-lab.io",
+      "group": "",
+      "labdir": "/home/alex/containerlabs/n9k_lab/clab-nexus9k-lab/nxos-spine101",
+      "kind": "cisco_n9kv",
+      "image": "vrnetlab/cisco_n9kv:10.4.7.M",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.11",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-f8e4e72a0e7e",
+        "clab-node-group": "",
+        "clab-node-kind": "cisco_n9kv",
+        "clab-node-lab-dir": "/home/alex/containerlabs/n9k_lab/clab-nexus9k-lab/nxos-spine101",
+        "clab-node-longname": "clab-nexus9k-lab-nxos-spine101",
+        "clab-node-name": "nxos-spine101",
+        "clab-node-type": "",
+        "clab-owner": "alex",
+        "clab-topo-file": "/home/alex/containerlabs/n9k_lab/nxos-lab.clab.yml",
+        "containerlab": "nexus9k-lab"
+      },
+      "port-bindings": [
+      ]
+    },
+    "nxos-spine102": {
+      "index": "9",
+      "shortname": "nxos-spine102",
+      "longname": "clab-nexus9k-lab-nxos-spine102",
+      "fqdn": "nxos-spine102.nexus9k-lab.io",
+      "group": "",
+      "labdir": "/home/alex/containerlabs/n9k_lab/clab-nexus9k-lab/nxos-spine102",
+      "kind": "cisco_n9kv",
+      "image": "vrnetlab/cisco_n9kv:10.4.7.M",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.12",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-f8e4e72a0e7e",
+        "clab-node-group": "",
+        "clab-node-kind": "cisco_n9kv",
+        "clab-node-lab-dir": "/home/alex/containerlabs/n9k_lab/clab-nexus9k-lab/nxos-spine102",
+        "clab-node-longname": "clab-nexus9k-lab-nxos-spine102",
+        "clab-node-name": "nxos-spine102",
+        "clab-node-type": "",
+        "clab-owner": "alex",
+        "clab-topo-file": "/home/alex/containerlabs/n9k_lab/nxos-lab.clab.yml",
+        "containerlab": "nexus9k-lab"
+      },
+      "port-bindings": [
+      ]
+    }
+  },
+  "links": [
+    {
+      "endpoints": {
+        "a": {
+          "node": "nxos-leaf101",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:69:ec:92",
+          "peer": "z"
+        },
+        "z": {
+          "node": "client1",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:c8:17:0b",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "nxos-leaf101",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:0d:a1:78",
+          "peer": "z"
+        },
+        "z": {
+          "node": "client1",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:9c:00:f7",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "nxos-leaf101",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:cc:68:65",
+          "peer": "z"
+        },
+        "z": {
+          "node": "client2",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:1c:22:d9",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "nxos-leaf101",
+          "interface": "eth4",
+          "mac": "aa:c1:ab:a6:4e:0d",
+          "peer": "z"
+        },
+        "z": {
+          "node": "client2",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:71:69:ba",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "nxos-leaf102",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:8c:11:a0",
+          "peer": "z"
+        },
+        "z": {
+          "node": "client3",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:64:48:53",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "nxos-leaf102",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:65:29:10",
+          "peer": "z"
+        },
+        "z": {
+          "node": "client3",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:fd:38:4c",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "nxos-leaf102",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:51:c6:cc",
+          "peer": "z"
+        },
+        "z": {
+          "node": "client4",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:5f:98:5f",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "nxos-leaf102",
+          "interface": "eth4",
+          "mac": "aa:c1:ab:90:2d:0d",
+          "peer": "z"
+        },
+        "z": {
+          "node": "client4",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:35:17:d7",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "nxos-leaf103",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:32:c3:fb",
+          "peer": "z"
+        },
+        "z": {
+          "node": "client5",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:bf:4e:fa",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "nxos-leaf103",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:8a:31:c0",
+          "peer": "z"
+        },
+        "z": {
+          "node": "client5",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:9b:81:be",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "nxos-leaf101",
+          "interface": "eth63",
+          "mac": "aa:c1:ab:29:07:3f",
+          "peer": "z"
+        },
+        "z": {
+          "node": "nxos-spine101",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:c9:47:ff",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "nxos-leaf101",
+          "interface": "eth64",
+          "mac": "aa:c1:ab:30:57:19",
+          "peer": "z"
+        },
+        "z": {
+          "node": "nxos-spine102",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:d0:47:a8",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "nxos-leaf102",
+          "interface": "eth63",
+          "mac": "aa:c1:ab:6a:ea:2e",
+          "peer": "z"
+        },
+        "z": {
+          "node": "nxos-spine101",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:f2:45:da",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "nxos-leaf102",
+          "interface": "eth64",
+          "mac": "aa:c1:ab:8a:bf:83",
+          "peer": "z"
+        },
+        "z": {
+          "node": "nxos-spine102",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:9b:8e:22",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "nxos-leaf103",
+          "interface": "eth63",
+          "mac": "aa:c1:ab:ad:cb:fa",
+          "peer": "z"
+        },
+        "z": {
+          "node": "nxos-spine101",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:a9:e6:60",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "nxos-leaf103",
+          "interface": "eth64",
+          "mac": "aa:c1:ab:ae:f4:80",
+          "peer": "z"
+        },
+        "z": {
+          "node": "nxos-spine102",
+          "interface": "eth3",
+          "mac": "aa:c1:ab:79:27:df",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "nxos-leaf101",
+          "interface": "eth60",
+          "mac": "aa:c1:ab:27:43:b6",
+          "peer": "z"
+        },
+        "z": {
+          "node": "nxos-leaf102",
+          "interface": "eth60",
+          "mac": "aa:c1:ab:37:53:c8",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "nxos-leaf101",
+          "interface": "eth61",
+          "mac": "aa:c1:ab:dc:00:f9",
+          "peer": "z"
+        },
+        "z": {
+          "node": "nxos-leaf102",
+          "interface": "eth61",
+          "mac": "aa:c1:ab:7e:57:83",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "nxos-leaf101",
+          "interface": "eth62",
+          "mac": "aa:c1:ab:71:eb:18",
+          "peer": "z"
+        },
+        "z": {
+          "node": "nxos-leaf102",
+          "interface": "eth62",
+          "mac": "aa:c1:ab:f8:01:99",
+          "peer": "a"
+        }
+      }
+    }
+  ]
+}

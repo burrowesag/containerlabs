@@ -1,0 +1,51 @@
+---
+nxos-leaf101:
+    username: admin
+    password: admin
+    platform: cisco_n9kv
+    hostname: 172.20.20.101
+nxos-leaf102:
+    username: admin
+    password: admin
+    platform: cisco_n9kv
+    hostname: 172.20.20.102
+nxos-leaf103:
+    username: admin
+    password: admin
+    platform: cisco_n9kv
+    hostname: 172.20.20.103
+nxos-spine101:
+    username: admin
+    password: admin
+    platform: cisco_n9kv
+    hostname: 172.20.20.11
+nxos-spine102:
+    username: admin
+    password: admin
+    platform: cisco_n9kv
+    hostname: 172.20.20.12
+client1:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.20.20.201
+client2:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.20.20.202
+client3:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.20.20.203
+client4:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.20.20.204
+client5:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.20.20.205

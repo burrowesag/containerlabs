@@ -18,24 +18,29 @@ topology:
     # LEAVES
     nxos-leaf101:
       kind: cisco_n9kv
-      startup-config: configs/leaf101.cfg
+      startup-config: configs/nxos.cfg
+#      startup-config: configs/leaf101.cfg
       mgmt-ipv4: 172.20.20.101
     nxos-leaf102:
       kind: cisco_n9kv
-      startup-config: configs/leaf102.cfg
+      startup-config: configs/nxos.cfg
+#      startup-config: configs/leaf102.cfg
       mgmt-ipv4: 172.20.20.102
     nxos-leaf103:
       kind: cisco_n9kv
-      startup-config: configs/leaf103.cfg
+      startup-config: configs/nxos.cfg
+#      startup-config: configs/leaf103.cfg
       mgmt-ipv4: 172.20.20.103
     # SPINES
     nxos-spine101:
       kind: cisco_n9kv
-      startup-config: configs/spine101.cfg
+      startup-config: configs/nxos.cfg
+#      startup-config: configs/spine101.cfg
       mgmt-ipv4: 172.20.20.11
     nxos-spine102:
       kind: cisco_n9kv
-      startup-config: configs/spine102.cfg
+      startup-config: configs/nxos.cfg
+#      startup-config: configs/spine102.cfg
       mgmt-ipv4: 172.20.20.12
     # CLIENTS
     client1:
